@@ -1,0 +1,831 @@
+Mplus VERSION 8.3
+MUTHEN & MUTHEN
+03/09/2026  11:55 AM
+
+INPUT INSTRUCTIONS
+
+  DATA:FILE IS C:\Users\Administrator\Desktop\Study 1\SE SCS TA_Study 1 Data.dat;
+
+  VARIABLE:
+  !定义变量
+  NAMES ARE
+  ID
+  Age
+  Major
+  Sex
+  Grade
+  Economics
+  Q1
+  Q2
+  Q3
+  Q4
+  T1SC1
+  T1SC2
+  T1SC3
+  T1SC4
+  T1SC5
+  T1SC6
+  T1SC7
+  T1SC8
+  T1SC9
+  T1SC10
+  T1SC11
+  T1SC12
+  T1SC13
+  T1SC14
+  T1SC15
+  T1SC16
+  T1SC17
+  T1SC18
+  T1SC19
+  T1SC20
+  T1SC21
+  T1SC22
+  T1SC23
+  T1SC24
+  T1SC25
+  T1SC26
+  T1SelfEfficay1
+  T1SelfEfficay2
+  T1SelfEfficay3
+  T1SelfEfficay4
+  T1SelfEfficay5
+  T1SelfEfficay6
+  T1SelfEfficay7
+  T1SelfEfficay8
+  T1SelfEfficay9
+  T1SelfEfficay10
+  T1SelfEsteem1
+  T1SelfEsteem2
+  T1SelfEsteem3
+  T1SelfEsteem4
+  T1SelfEsteem5
+  T1SelfEsteem6
+  T1SelfEsteem7
+  T1SelfEsteem8
+  T1SelfEsteem9
+  T1SelfEsteem10
+  T1TA1
+  T1TA2
+  T1TA3
+  T1TA4
+  T1TA5
+  T1TA6
+  T1TA7
+  T1TA8
+  T1TA9
+  T1TA10
+  T1TA11
+  T1TA12
+  T1TA13
+  T1TA14
+  T1TA15
+  T1TA16
+  T1TA17
+  T1TA18
+  T1TA19
+  T1TA20
+  T2SC1
+  T2SC2
+  T2SC3
+  T2SC4
+  T2SC5
+  T2SC6
+  T2SC7
+  T2SC8
+  T2SC9
+  T2SC10
+  T2SC11
+  T2SC12
+  T2SC13
+  T2SC14
+  T2SC15
+  T2SC16
+  T2SC17
+  T2SC18
+  T2SC19
+  T2SC20
+  T2SC21
+  T2SC22
+  T2SC23
+  T2SC24
+  T2SC25
+  T2SC26
+  T2SelfEfficay1
+  T2SelfEfficay2
+  T2SelfEfficay3
+  T2SelfEfficay4
+  T2SelfEfficay5
+  T2SelfEfficay6
+  T2SelfEfficay7
+  T2SelfEfficay8
+  T2SelfEfficay9
+  T2SelfEfficay10
+  T2SelfEsteem1
+  T2SelfEsteem2
+  T2SelfEsteem3
+  T2SelfEsteem4
+  T2SelfEsteem5
+  T2SelfEsteem6
+  T2SelfEsteem7
+  T2SelfEsteem8
+  T2SelfEsteem9
+  T2SelfEsteem10
+  T2TA1
+  T2TA2
+  T2TA3
+  T2TA4
+  T2TA5
+  T2TA6
+  T2TA7
+  T2TA8
+  T2TA9
+  T2TA10
+  T2TA11
+  T2TA12
+  T2TA13
+  T2TA14
+  T2TA15
+  T2TA16
+  T2TA17
+  T2TA18
+  T2TA19
+  T2TA20
+  Male_n2
+  Grade_n2
+  Q1_n2
+  Q2_n2
+  Q3_n3
+  Q4_n3
+  Major_n2
+  T1SelfEsteem2_R
+  T1SelfEsteem4_R
+  T1SelfEsteem6_R
+  T1SelfEsteem8_R
+  T1SelfEsteem10_R
+  T2SelfEsteem2_R
+  T2SelfEsteem4_R
+  T2SelfEsteem6_R
+  T2SelfEsteem8_R
+  T2SelfEsteem10_R
+  T1TA1_R
+  T2TA1_R
+  T1SC1_R
+  T1SC8_R
+  T1S11_R
+  T1SC16_R
+  T1SC21_R
+  T1SC4_R
+  T1SC13_R
+  T1SC18_R
+  T1SC25_R
+  T1SC2_R
+  T1SC6_R
+  T1SC20_R
+  T1SC24_R
+  T2SC1_R
+  T2SC8_R
+  T2S11_R
+  T2SC16_R
+  T2SC21_R
+  T2SC4_R
+  T2SC13_R
+  T2SC18_R
+  T2SC25_R
+  T2SC2_R
+  T2SC6_R
+  T2SC20_R
+  T2SC24_R;
+
+  USEVAR ARE
+  T1SelfEsteem1
+  T1SelfEsteem2_R
+  T1SelfEsteem3
+  T1SelfEsteem4_R
+  T1SelfEsteem5
+  T1SelfEsteem6_R
+  T1SelfEsteem7
+  T1SelfEsteem8_R
+  T1SelfEsteem9
+  T1SelfEsteem10_R;
+
+  ANALYSIS:
+  estimator = MLM;
+
+  MODEL:
+  !CFT of Self Esteem
+  T1SE1 by
+  T1SelfEsteem1
+  T1SelfEsteem3
+  T1SelfEsteem5
+  T1SelfEsteem7
+  T1SelfEsteem9;
+
+  T1SE2 by
+  T1SelfEsteem2_R
+  T1SelfEsteem4_R
+  T1SelfEsteem6_R
+  T1SelfEsteem8_R
+  T1SelfEsteem10_R;
+
+  OUTPUT:STANDARDIZED CINTERVAL MOD;
+
+
+
+*** WARNING in VARIABLE command
+  Note that only the first 8 characters of variable names are used in the output.
+  Shorten variable names to avoid any confusion.
+   1 WARNING(S) FOUND IN THE INPUT INSTRUCTIONS
+
+
+
+
+SUMMARY OF ANALYSIS
+
+Number of groups                                                 1
+Number of observations                                         393
+
+Number of dependent variables                                   10
+Number of independent variables                                  0
+Number of continuous latent variables                            2
+
+Observed dependent variables
+
+  Continuous
+   T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE
+   T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE
+
+Continuous latent variables
+   T1SE1       T1SE2
+
+
+Estimator                                                      MLM
+Information matrix                                        EXPECTED
+Maximum number of iterations                                  1000
+Convergence criterion                                    0.500D-04
+Maximum number of steepest descent iterations                   20
+
+Input data file(s)
+  C:\Users\Administrator\Desktop\Study 1\SE SCS TA_Study 1 Data.dat
+
+Input data format  FREE
+
+
+
+UNIVARIATE SAMPLE STATISTICS
+
+
+     UNIVARIATE HIGHER-ORDER MOMENT DESCRIPTIVE STATISTICS
+
+         Variable/         Mean/     Skewness/   Minimum/ % with                Percentiles
+        Sample Size      Variance    Kurtosis    Maximum  Min/Max      20%/60%    40%/80%    Median
+
+     T1SELFESTEEM1         2.924      -0.433       1.000    1.78%       3.000      3.000      3.000
+             393.000       0.371       0.982       4.000   13.23%       3.000      3.000
+     T1SELFESTEEM2_R       2.891      -0.214       1.000    3.05%       2.000      3.000      3.000
+             393.000       0.591      -0.469       4.000   21.63%       3.000      4.000
+     T1SELFESTEEM3         3.064      -0.300       1.000    1.02%       3.000      3.000      3.000
+             393.000       0.380       0.563       4.000   21.37%       3.000      4.000
+     T1SELFESTEEM4_R       2.613       0.141       1.000    5.09%       2.000      2.000      3.000
+             393.000       0.604      -0.524       4.000   13.23%       3.000      3.000
+     T1SELFESTEEM5         2.952      -0.306       1.000    0.76%       3.000      3.000      3.000
+             393.000       0.300       1.214       4.000   11.96%       3.000      3.000
+     T1SELFESTEEM6_R       2.361       0.409       1.000    8.14%       2.000      2.000      2.000
+             393.000       0.536      -0.033       4.000    7.12%       2.000      3.000
+     T1SELFESTEEM7         2.969      -0.332       1.000    1.27%       3.000      3.000      3.000
+             393.000       0.365       0.804       4.000   15.52%       3.000      3.000
+     T1SELFESTEEM8_R       2.700       0.019       1.000    3.82%       2.000      2.000      3.000
+             393.000       0.566      -0.476       4.000   13.99%       3.000      3.000
+     T1SELFESTEEM9         2.939      -0.247       1.000    1.27%       2.000      3.000      3.000
+             393.000       0.403       0.290       4.000   16.03%       3.000      3.000
+     T1SELFESTEEM10_       2.926      -0.183       1.000    2.80%       2.000      3.000      3.000
+             393.000       0.654      -0.788       4.000   26.46%       3.000      4.000
+
+
+THE MODEL ESTIMATION TERMINATED NORMALLY
+
+
+
+MODEL FIT INFORMATION
+
+Number of Free Parameters                       31
+
+Loglikelihood
+
+          H0 Value                       -3132.216
+          H1 Value                       -3098.451
+
+Information Criteria
+
+          Akaike (AIC)                    6326.433
+          Bayesian (BIC)                  6449.621
+          Sample-Size Adjusted BIC        6351.258
+            (n* = (n + 2) / 24)
+
+Chi-Square Test of Model Fit
+
+          Value                             44.645*
+          Degrees of Freedom                    34
+          P-Value                           0.1046
+          Scaling Correction Factor         1.5126
+            for MLM
+
+*   The chi-square value for MLM, MLMV, MLR, ULSMV, WLSM and WLSMV cannot be used
+    for chi-square difference testing in the regular way.  MLM, MLR and WLSM
+    chi-square difference testing is described on the Mplus website.  MLMV, WLSMV,
+    and ULSMV difference testing is done using the DIFFTEST option.
+
+RMSEA (Root Mean Square Error Of Approximation)
+
+          Estimate                           0.028
+          90 Percent C.I.                    0.000  0.049
+          Probability RMSEA <= .05           0.959
+
+CFI/TLI
+
+          CFI                                0.992
+          TLI                                0.989
+
+Chi-Square Test of Model Fit for the Baseline Model
+
+          Value                           1312.016
+          Degrees of Freedom                    45
+          P-Value                           0.0000
+
+SRMR (Standardized Root Mean Square Residual)
+
+          Value                              0.031
+
+
+
+MODEL RESULTS
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         1.000      0.000    999.000    999.000
+    T1SELFESTE         1.020      0.090     11.319      0.000
+    T1SELFESTE         0.935      0.076     12.351      0.000
+    T1SELFESTE         1.133      0.089     12.706      0.000
+    T1SELFESTE         1.075      0.094     11.404      0.000
+
+ T1SE2    BY
+    T1SELFESTE         1.000      0.000    999.000    999.000
+    T1SELFESTE         0.938      0.054     17.348      0.000
+    T1SELFESTE         0.779      0.059     13.300      0.000
+    T1SELFESTE         0.692      0.064     10.791      0.000
+    T1SELFESTE         1.075      0.048     22.415      0.000
+
+ T1SE2    WITH
+    T1SE1              0.190      0.025      7.595      0.000
+
+ Intercepts
+    T1SELFESTE         2.924      0.031     95.187      0.000
+    T1SELFESTE         2.891      0.039     74.535      0.000
+    T1SELFESTE         3.064      0.031     98.500      0.000
+    T1SELFESTE         2.613      0.039     66.681      0.000
+    T1SELFESTE         2.952      0.028    106.750      0.000
+    T1SELFESTE         2.361      0.037     63.933      0.000
+    T1SELFESTE         2.969      0.030     97.374      0.000
+    T1SELFESTE         2.700      0.038     71.118      0.000
+    T1SELFESTE         2.939      0.032     91.732      0.000
+    T1SELFESTE         2.926      0.041     71.755      0.000
+
+ Variances
+    T1SE1              0.182      0.029      6.283      0.000
+    T1SE2              0.415      0.038     11.036      0.000
+
+ Residual Variances
+    T1SELFESTE         0.189      0.019      9.914      0.000
+    T1SELFESTE         0.176      0.020      8.587      0.000
+    T1SELFESTE         0.191      0.022      8.815      0.000
+    T1SELFESTE         0.238      0.025      9.416      0.000
+    T1SELFESTE         0.142      0.015      9.747      0.000
+    T1SELFESTE         0.284      0.022     12.698      0.000
+    T1SELFESTE         0.132      0.017      7.725      0.000
+    T1SELFESTE         0.367      0.037      9.870      0.000
+    T1SELFESTE         0.193      0.023      8.598      0.000
+    T1SELFESTE         0.173      0.021      8.308      0.000
+
+
+STANDARDIZED MODEL RESULTS
+
+
+STDYX Standardization
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         0.700      0.037     18.966      0.000
+    T1SELFESTE         0.705      0.035     19.896      0.000
+    T1SELFESTE         0.727      0.035     20.797      0.000
+    T1SELFESTE         0.799      0.029     27.539      0.000
+    T1SELFESTE         0.721      0.038     19.109      0.000
+
+ T1SE2    BY
+    T1SELFESTE         0.838      0.021     39.551      0.000
+    T1SELFESTE         0.778      0.027     28.731      0.000
+    T1SELFESTE         0.685      0.032     21.226      0.000
+    T1SELFESTE         0.593      0.048     12.421      0.000
+    T1SELFESTE         0.857      0.019     46.005      0.000
+
+ T1SE2    WITH
+    T1SE1              0.693      0.053     13.077      0.000
+
+ Intercepts
+    T1SELFESTE         4.802      0.217     22.076      0.000
+    T1SELFESTE         3.760      0.133     28.201      0.000
+    T1SELFESTE         4.969      0.202     24.578      0.000
+    T1SELFESTE         3.364      0.108     31.205      0.000
+    T1SELFESTE         5.385      0.254     21.201      0.000
+    T1SELFESTE         3.225      0.109     29.601      0.000
+    T1SELFESTE         4.912      0.218     22.496      0.000
+    T1SELFESTE         3.587      0.123     29.285      0.000
+    T1SELFESTE         4.627      0.190     24.316      0.000
+    T1SELFESTE         3.620      0.121     30.006      0.000
+
+ Variances
+    T1SE1              1.000      0.000    999.000    999.000
+    T1SE2              1.000      0.000    999.000    999.000
+
+ Residual Variances
+    T1SELFESTE         0.510      0.052      9.882      0.000
+    T1SELFESTE         0.297      0.036      8.367      0.000
+    T1SELFESTE         0.503      0.050     10.055      0.000
+    T1SELFESTE         0.395      0.042      9.361      0.000
+    T1SELFESTE         0.471      0.051      9.267      0.000
+    T1SELFESTE         0.530      0.044     11.986      0.000
+    T1SELFESTE         0.362      0.046      7.816      0.000
+    T1SELFESTE         0.648      0.057     11.449      0.000
+    T1SELFESTE         0.480      0.054      8.807      0.000
+    T1SELFESTE         0.265      0.032      8.292      0.000
+
+
+STDY Standardization
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         0.700      0.037     18.966      0.000
+    T1SELFESTE         0.705      0.035     19.896      0.000
+    T1SELFESTE         0.727      0.035     20.797      0.000
+    T1SELFESTE         0.799      0.029     27.539      0.000
+    T1SELFESTE         0.721      0.038     19.109      0.000
+
+ T1SE2    BY
+    T1SELFESTE         0.838      0.021     39.551      0.000
+    T1SELFESTE         0.778      0.027     28.731      0.000
+    T1SELFESTE         0.685      0.032     21.226      0.000
+    T1SELFESTE         0.593      0.048     12.421      0.000
+    T1SELFESTE         0.857      0.019     46.005      0.000
+
+ T1SE2    WITH
+    T1SE1              0.693      0.053     13.077      0.000
+
+ Intercepts
+    T1SELFESTE         4.802      0.217     22.076      0.000
+    T1SELFESTE         3.760      0.133     28.201      0.000
+    T1SELFESTE         4.969      0.202     24.578      0.000
+    T1SELFESTE         3.364      0.108     31.205      0.000
+    T1SELFESTE         5.385      0.254     21.201      0.000
+    T1SELFESTE         3.225      0.109     29.601      0.000
+    T1SELFESTE         4.912      0.218     22.496      0.000
+    T1SELFESTE         3.587      0.123     29.285      0.000
+    T1SELFESTE         4.627      0.190     24.316      0.000
+    T1SELFESTE         3.620      0.121     30.006      0.000
+
+ Variances
+    T1SE1              1.000      0.000    999.000    999.000
+    T1SE2              1.000      0.000    999.000    999.000
+
+ Residual Variances
+    T1SELFESTE         0.510      0.052      9.882      0.000
+    T1SELFESTE         0.297      0.036      8.367      0.000
+    T1SELFESTE         0.503      0.050     10.055      0.000
+    T1SELFESTE         0.395      0.042      9.361      0.000
+    T1SELFESTE         0.471      0.051      9.267      0.000
+    T1SELFESTE         0.530      0.044     11.986      0.000
+    T1SELFESTE         0.362      0.046      7.816      0.000
+    T1SELFESTE         0.648      0.057     11.449      0.000
+    T1SELFESTE         0.480      0.054      8.807      0.000
+    T1SELFESTE         0.265      0.032      8.292      0.000
+
+
+STD Standardization
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         0.426      0.034     12.566      0.000
+    T1SELFESTE         0.435      0.030     14.678      0.000
+    T1SELFESTE         0.399      0.032     12.581      0.000
+    T1SELFESTE         0.483      0.030     15.946      0.000
+    T1SELFESTE         0.458      0.034     13.667      0.000
+
+ T1SE2    BY
+    T1SELFESTE         0.644      0.029     22.071      0.000
+    T1SELFESTE         0.605      0.032     19.025      0.000
+    T1SELFESTE         0.502      0.036     14.101      0.000
+    T1SELFESTE         0.446      0.040     11.153      0.000
+    T1SELFESTE         0.693      0.027     25.450      0.000
+
+ T1SE2    WITH
+    T1SE1              0.693      0.053     13.077      0.000
+
+ Intercepts
+    T1SELFESTE         2.924      0.031     95.187      0.000
+    T1SELFESTE         2.891      0.039     74.535      0.000
+    T1SELFESTE         3.064      0.031     98.500      0.000
+    T1SELFESTE         2.613      0.039     66.681      0.000
+    T1SELFESTE         2.952      0.028    106.750      0.000
+    T1SELFESTE         2.361      0.037     63.933      0.000
+    T1SELFESTE         2.969      0.030     97.374      0.000
+    T1SELFESTE         2.700      0.038     71.118      0.000
+    T1SELFESTE         2.939      0.032     91.732      0.000
+    T1SELFESTE         2.926      0.041     71.755      0.000
+
+ Variances
+    T1SE1              1.000      0.000    999.000    999.000
+    T1SE2              1.000      0.000    999.000    999.000
+
+ Residual Variances
+    T1SELFESTE         0.189      0.019      9.914      0.000
+    T1SELFESTE         0.176      0.020      8.587      0.000
+    T1SELFESTE         0.191      0.022      8.815      0.000
+    T1SELFESTE         0.238      0.025      9.416      0.000
+    T1SELFESTE         0.142      0.015      9.747      0.000
+    T1SELFESTE         0.284      0.022     12.698      0.000
+    T1SELFESTE         0.132      0.017      7.725      0.000
+    T1SELFESTE         0.367      0.037      9.870      0.000
+    T1SELFESTE         0.193      0.023      8.598      0.000
+    T1SELFESTE         0.173      0.021      8.308      0.000
+
+
+R-SQUARE
+
+    Observed                                        Two-Tailed
+    Variable        Estimate       S.E.  Est./S.E.    P-Value
+
+    T1SELFES           0.490      0.052      9.483      0.000
+    T1SELFES           0.703      0.036     19.776      0.000
+    T1SELFES           0.497      0.050      9.948      0.000
+    T1SELFES           0.605      0.042     14.366      0.000
+    T1SELFES           0.529      0.051     10.399      0.000
+    T1SELFES           0.470      0.044     10.613      0.000
+    T1SELFES           0.638      0.046     13.770      0.000
+    T1SELFES           0.352      0.057      6.210      0.000
+    T1SELFES           0.520      0.054      9.555      0.000
+    T1SELFES           0.735      0.032     23.003      0.000
+
+
+QUALITY OF NUMERICAL RESULTS
+
+     Condition Number for the Information Matrix              0.261E-02
+       (ratio of smallest to largest eigenvalue)
+
+
+CONFIDENCE INTERVALS OF MODEL RESULTS
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SELFESTE       0.788       0.844       0.872       1.020       1.169       1.197       1.253
+    T1SELFESTE       0.740       0.787       0.811       0.935       1.060       1.084       1.131
+    T1SELFESTE       0.903       0.958       0.986       1.133       1.280       1.308       1.363
+    T1SELFESTE       0.832       0.890       0.920       1.075       1.230       1.260       1.318
+
+ T1SE2    BY
+    T1SELFESTE       1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SELFESTE       0.799       0.832       0.849       0.938       1.027       1.044       1.077
+    T1SELFESTE       0.628       0.664       0.682       0.779       0.875       0.893       0.929
+    T1SELFESTE       0.527       0.567       0.587       0.692       0.798       0.818       0.858
+    T1SELFESTE       0.952       0.981       0.997       1.075       1.154       1.170       1.199
+
+ T1SE2    WITH
+    T1SE1            0.126       0.141       0.149       0.190       0.231       0.239       0.255
+
+ Intercepts
+    T1SELFES         2.845       2.863       2.873       2.924       2.974       2.984       3.003
+    T1SELFES         2.791       2.815       2.827       2.891       2.954       2.967       2.990
+    T1SELFES         2.983       3.003       3.012       3.064       3.115       3.125       3.144
+    T1SELFES         2.512       2.536       2.549       2.613       2.678       2.690       2.714
+    T1SELFES         2.880       2.897       2.906       2.952       2.997       3.006       3.023
+    T1SELFES         2.266       2.289       2.301       2.361       2.422       2.434       2.456
+    T1SELFES         2.891       2.910       2.919       2.969       3.020       3.029       3.048
+    T1SELFES         2.602       2.625       2.637       2.700       2.762       2.774       2.798
+    T1SELFES         2.856       2.876       2.886       2.939       2.992       3.002       3.021
+    T1SELFES         2.821       2.846       2.859       2.926       2.993       3.006       3.031
+
+ Variances
+    T1SE1            0.107       0.125       0.134       0.182       0.229       0.238       0.256
+    T1SE2            0.318       0.342       0.353       0.415       0.477       0.489       0.512
+
+ Residual Variances
+    T1SELFES         0.140       0.152       0.158       0.189       0.221       0.227       0.238
+    T1SELFES         0.123       0.136       0.142       0.176       0.209       0.216       0.228
+    T1SELFES         0.135       0.149       0.155       0.191       0.227       0.234       0.247
+    T1SELFES         0.173       0.189       0.197       0.238       0.280       0.288       0.303
+    T1SELFES         0.104       0.113       0.118       0.142       0.165       0.170       0.179
+    T1SELFES         0.227       0.240       0.248       0.284       0.321       0.328       0.342
+    T1SELFES         0.088       0.099       0.104       0.132       0.161       0.166       0.176
+    T1SELFES         0.271       0.294       0.306       0.367       0.428       0.440       0.463
+    T1SELFES         0.136       0.149       0.156       0.193       0.230       0.238       0.251
+    T1SELFES         0.119       0.132       0.139       0.173       0.207       0.214       0.227
+
+
+CONFIDENCE INTERVALS OF STANDARDIZED MODEL RESULTS
+
+
+STDYX Standardization
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       0.605       0.627       0.639       0.700       0.760       0.772       0.795
+    T1SELFESTE       0.614       0.636       0.647       0.705       0.764       0.775       0.797
+    T1SELFESTE       0.637       0.659       0.670       0.727       0.785       0.796       0.817
+    T1SELFESTE       0.724       0.742       0.751       0.799       0.846       0.856       0.873
+    T1SELFESTE       0.624       0.647       0.659       0.721       0.783       0.795       0.819
+
+ T1SE2    BY
+    T1SELFESTE       0.784       0.797       0.803       0.838       0.873       0.880       0.893
+    T1SELFESTE       0.708       0.725       0.734       0.778       0.823       0.831       0.848
+    T1SELFESTE       0.602       0.622       0.632       0.685       0.738       0.749       0.768
+    T1SELFESTE       0.470       0.499       0.514       0.593       0.672       0.687       0.716
+    T1SELFESTE       0.809       0.821       0.827       0.857       0.888       0.894       0.905
+
+ T1SE2    WITH
+    T1SE1            0.556       0.589       0.606       0.693       0.780       0.797       0.829
+
+ Intercepts
+    T1SELFES         4.241       4.375       4.444       4.802       5.159       5.228       5.362
+    T1SELFES         3.416       3.498       3.540       3.760       3.979       4.021       4.103
+    T1SELFES         4.448       4.572       4.636       4.969       5.301       5.365       5.489
+    T1SELFES         3.086       3.152       3.186       3.364       3.541       3.575       3.641
+    T1SELFES         4.731       4.887       4.967       5.385       5.803       5.883       6.039
+    T1SELFES         2.944       3.011       3.046       3.225       3.404       3.439       3.506
+    T1SELFES         4.349       4.484       4.553       4.912       5.271       5.340       5.474
+    T1SELFES         3.272       3.347       3.386       3.587       3.789       3.828       3.903
+    T1SELFES         4.137       4.254       4.314       4.627       4.940       5.000       5.117
+    T1SELFES         3.309       3.383       3.421       3.620       3.818       3.856       3.930
+
+ Variances
+    T1SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+
+ Residual Variances
+    T1SELFES         0.377       0.409       0.425       0.510       0.595       0.612       0.643
+    T1SELFES         0.206       0.228       0.239       0.297       0.356       0.367       0.389
+    T1SELFES         0.374       0.405       0.420       0.503       0.585       0.601       0.631
+    T1SELFES         0.286       0.312       0.325       0.395       0.464       0.477       0.503
+    T1SELFES         0.340       0.372       0.388       0.471       0.555       0.571       0.602
+    T1SELFES         0.416       0.444       0.458       0.530       0.603       0.617       0.644
+    T1SELFES         0.243       0.271       0.286       0.362       0.438       0.453       0.481
+    T1SELFES         0.502       0.537       0.555       0.648       0.741       0.759       0.794
+    T1SELFES         0.339       0.373       0.390       0.480       0.569       0.586       0.620
+    T1SELFES         0.183       0.202       0.212       0.265       0.318       0.328       0.347
+
+
+STDY Standardization
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       0.605       0.627       0.639       0.700       0.760       0.772       0.795
+    T1SELFESTE       0.614       0.636       0.647       0.705       0.764       0.775       0.797
+    T1SELFESTE       0.637       0.659       0.670       0.727       0.785       0.796       0.817
+    T1SELFESTE       0.724       0.742       0.751       0.799       0.846       0.856       0.873
+    T1SELFESTE       0.624       0.647       0.659       0.721       0.783       0.795       0.819
+
+ T1SE2    BY
+    T1SELFESTE       0.784       0.797       0.803       0.838       0.873       0.880       0.893
+    T1SELFESTE       0.708       0.725       0.734       0.778       0.823       0.831       0.848
+    T1SELFESTE       0.602       0.622       0.632       0.685       0.738       0.749       0.768
+    T1SELFESTE       0.470       0.499       0.514       0.593       0.672       0.687       0.716
+    T1SELFESTE       0.809       0.821       0.827       0.857       0.888       0.894       0.905
+
+ T1SE2    WITH
+    T1SE1            0.556       0.589       0.606       0.693       0.780       0.797       0.829
+
+ Intercepts
+    T1SELFES         4.241       4.375       4.444       4.802       5.159       5.228       5.362
+    T1SELFES         3.416       3.498       3.540       3.760       3.979       4.021       4.103
+    T1SELFES         4.448       4.572       4.636       4.969       5.301       5.365       5.489
+    T1SELFES         3.086       3.152       3.186       3.364       3.541       3.575       3.641
+    T1SELFES         4.731       4.887       4.967       5.385       5.803       5.883       6.039
+    T1SELFES         2.944       3.011       3.046       3.225       3.404       3.439       3.506
+    T1SELFES         4.349       4.484       4.553       4.912       5.271       5.340       5.474
+    T1SELFES         3.272       3.347       3.386       3.587       3.789       3.828       3.903
+    T1SELFES         4.137       4.254       4.314       4.627       4.940       5.000       5.117
+    T1SELFES         3.309       3.383       3.421       3.620       3.818       3.856       3.930
+
+ Variances
+    T1SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+
+ Residual Variances
+    T1SELFES         0.377       0.409       0.425       0.510       0.595       0.612       0.643
+    T1SELFES         0.206       0.228       0.239       0.297       0.356       0.367       0.389
+    T1SELFES         0.374       0.405       0.420       0.503       0.585       0.601       0.631
+    T1SELFES         0.286       0.312       0.325       0.395       0.464       0.477       0.503
+    T1SELFES         0.340       0.372       0.388       0.471       0.555       0.571       0.602
+    T1SELFES         0.416       0.444       0.458       0.530       0.603       0.617       0.644
+    T1SELFES         0.243       0.271       0.286       0.362       0.438       0.453       0.481
+    T1SELFES         0.502       0.537       0.555       0.648       0.741       0.759       0.794
+    T1SELFES         0.339       0.373       0.390       0.480       0.569       0.586       0.620
+    T1SELFES         0.183       0.202       0.212       0.265       0.318       0.328       0.347
+
+
+STD Standardization
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       0.339       0.360       0.370       0.426       0.482       0.493       0.513
+    T1SELFESTE       0.359       0.377       0.386       0.435       0.484       0.493       0.511
+    T1SELFESTE       0.317       0.336       0.346       0.399       0.451       0.461       0.480
+    T1SELFESTE       0.405       0.424       0.433       0.483       0.533       0.542       0.561
+    T1SELFESTE       0.372       0.392       0.403       0.458       0.513       0.524       0.545
+
+ T1SE2    BY
+    T1SELFESTE       0.569       0.587       0.596       0.644       0.693       0.702       0.720
+    T1SELFESTE       0.523       0.542       0.552       0.605       0.657       0.667       0.686
+    T1SELFESTE       0.410       0.432       0.443       0.502       0.560       0.572       0.593
+    T1SELFESTE       0.343       0.368       0.380       0.446       0.512       0.525       0.549
+    T1SELFESTE       0.623       0.640       0.648       0.693       0.738       0.746       0.763
+
+ T1SE2    WITH
+    T1SE1            0.556       0.589       0.606       0.693       0.780       0.797       0.829
+
+ Intercepts
+    T1SELFES         2.845       2.863       2.873       2.924       2.974       2.984       3.003
+    T1SELFES         2.791       2.815       2.827       2.891       2.954       2.967       2.990
+    T1SELFES         2.983       3.003       3.012       3.064       3.115       3.125       3.144
+    T1SELFES         2.512       2.536       2.549       2.613       2.678       2.690       2.714
+    T1SELFES         2.880       2.897       2.906       2.952       2.997       3.006       3.023
+    T1SELFES         2.266       2.289       2.301       2.361       2.422       2.434       2.456
+    T1SELFES         2.891       2.910       2.919       2.969       3.020       3.029       3.048
+    T1SELFES         2.602       2.625       2.637       2.700       2.762       2.774       2.798
+    T1SELFES         2.856       2.876       2.886       2.939       2.992       3.002       3.021
+    T1SELFES         2.821       2.846       2.859       2.926       2.993       3.006       3.031
+
+ Variances
+    T1SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+
+ Residual Variances
+    T1SELFES         0.140       0.152       0.158       0.189       0.221       0.227       0.238
+    T1SELFES         0.123       0.136       0.142       0.176       0.209       0.216       0.228
+    T1SELFES         0.135       0.149       0.155       0.191       0.227       0.234       0.247
+    T1SELFES         0.173       0.189       0.197       0.238       0.280       0.288       0.303
+    T1SELFES         0.104       0.113       0.118       0.142       0.165       0.170       0.179
+    T1SELFES         0.227       0.240       0.248       0.284       0.321       0.328       0.342
+    T1SELFES         0.088       0.099       0.104       0.132       0.161       0.166       0.176
+    T1SELFES         0.271       0.294       0.306       0.367       0.428       0.440       0.463
+    T1SELFES         0.136       0.149       0.156       0.193       0.230       0.238       0.251
+    T1SELFES         0.119       0.132       0.139       0.173       0.207       0.214       0.227
+
+
+MODEL MODIFICATION INDICES
+
+NOTE:  Modification indices for direct effects of observed dependent variables
+regressed on covariates may not be included.  To include these, request
+MODINDICES (ALL).
+
+Minimum M.I. value for printing the modification index    10.000
+
+                                   M.I.     E.P.C.  Std E.P.C.  StdYX E.P.C.
+
+No modification indices above the minimum value.
+
+
+
+DIAGRAM INFORMATION
+
+  Use View Diagram under the Diagram menu in the Mplus Editor to view the diagram.
+  If running Mplus from the Mplus Diagrammer, the diagram opens automatically.
+
+  Diagram output
+    c:\users\administrator\desktop\study 1\cfa\self-esteem\cfa of self-esteem t1.dgm
+
+     Beginning Time:  11:55:20
+        Ending Time:  11:55:20
+       Elapsed Time:  00:00:00
+
+
+
+MUTHEN & MUTHEN
+3463 Stoner Ave.
+Los Angeles, CA  90066
+
+Tel: (310) 391-9971
+Fax: (310) 391-8971
+Web: www.StatModel.com
+Support: Support@StatModel.com
+
+Copyright (c) 1998-2019 Muthen & Muthen
