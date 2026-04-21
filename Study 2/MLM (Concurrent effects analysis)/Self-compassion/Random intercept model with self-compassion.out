@@ -1,0 +1,465 @@
+Mplus VERSION 8.3
+MUTHEN & MUTHEN
+03/09/2026   3:44 PM
+
+INPUT INSTRUCTIONS
+
+  DATA: File is C:\Users\Administrator\Desktop\Study 2\SE SCS TA Study 2 Data.dat;
+
+  VARIABLE:
+  NAMES ARE
+  ID
+  Sex
+  EconomicStatus
+  Age
+  day
+  Location_1
+  Location_2
+  Location_3
+  WhatYD_1
+  WhatYD_2
+  WhatYD_3
+  Nandu
+  Expectence
+  PerceivedImportance
+  EmotionalClimate
+  CommonHumanity
+  SelfKindness
+  Mindfulness
+  SelfEfficacy_1
+  SelfEfficacy_2
+  SelfEsteem_1
+  SelfEsteem_2
+  TestAnxiety_1
+  TestAnxiety_2
+  TestAnxiety_3
+  TestAnxiety_4
+  SelfEfficacy_Trait1
+  SelfEfficacy_Trait2
+  SelfEfficacy_Trait3
+  SelfEfficacy_Trait4
+  SelfEfficacy_Trait5
+  SelfEfficacy_Trait6
+  SelfEfficacy_Trait7
+  SelfEfficacy_Trait8
+  SelfEfficacy_Trait9
+  SelfEfficacy_Trait10
+  SelfEsteem_Trait1
+  SelfEsteem_Trait2
+  SelfEsteem_Trait3
+  SelfEsteem_Trait4
+  SelfEsteem_Trait5
+  SelfEsteem_Trait6
+  SelfEsteem_Trait7
+  SelfEsteem_Trait8
+  SelfEsteem_Trait9
+  SelfEsteem_Trait10
+  SelfCom_Trait1
+  SelfCom_Trait2
+  SelfCom_Trait3
+  SelfCom_Trait4
+  SelfCom_Trait5
+  SelfCom_Trait6
+  SelfCom_Trait7
+  SelfCom_Trait8
+  SelfCom_Trait9
+  SelfCom_Trait10
+  SelfCom_Trait11
+  SelfCom_Trait12
+  SelfCom_Trait13
+  SelfCom_Trait14
+  SelfCom_Trait15
+  SelfCom_Trait16
+  SelfCom_Trait17
+  SelfCom_Trait18
+  SelfCom_Trait19
+  SelfCom_Trait20
+  SelfCom_Trait21
+  SelfCom_Trait22
+  SelfCom_Trait23
+  SelfCom_Trait24
+  SelfCom_Trait25
+  SelfCom_Trait26
+  T0SCS
+  T0SelfEfficacy
+  T0SelfEsteem
+  T0TA
+  TraitEfficacy
+  TraitEsteem
+  TraitCompassion
+  mean_nandu
+  mean_Expectence
+  mean_PerceivedImportance
+  mean_EmotionalClimate
+  mean_T1SCS
+  mean_T1SelfEfficacy
+  mean_T1SelfEsteem
+  mean_T1TA
+  T1SCS
+  T1SelfEfficacy
+  T1SelfEsteem
+  T1TA;
+
+  MISSING=all(-999);
+
+  USEVAR =
+  Location_2
+  Location_3
+  T0SCS
+  T0TA;
+
+  CLUSTER = ID;
+
+  WITHIN =
+  Location_2
+  Location_3
+  T0SCS;
+
+  BETWEEN = ;
+
+  !DEFINE: CENTER (groupmean); 
+  DEFINE:
+  CENTER T0SCS (groupmean);
+
+  ANALYSIS:
+  TYPE=TWOLEVEL random;
+  ESTIMATOR=MLR;
+
+  MODEL:
+  %WITHIN%
+  T0TA on Location_2;
+  T0TA on Location_3;
+  T0TA on T0SCS;
+
+  %BETWEEN%
+  T0TA;
+
+  OUTPUT:
+   SAMPSTAT;                 
+   STANDARDIZED;            
+   CINTERVAL;               
+
+
+
+*** WARNING in VARIABLE command
+  Note that only the first 8 characters of variable names are used in the output.
+  Shorten variable names to avoid any confusion.
+*** WARNING
+  One or more individual-level variables have no variation within a
+  cluster for the following clusters.
+
+     Variable   Cluster IDs with no within-cluster variation
+
+      T0TA        9 64 1 59
+      LOCATION    10 17 3
+      LOCATION    65 69
+
+*** WARNING in OUTPUT command
+  STANDARDIZED (STD, STDY, STDYX) options are available only for TYPE=TWOLEVEL RANDOM
+  with ESTIMATOR=BAYES.  Request for STANDARDIZED (STD, STDY, STDYX) is ignored.
+*** WARNING
+  Data set contains cases with missing on all variables.
+  These cases were not included in the analysis.
+  Number of cases with missing on all variables:  156
+   4 WARNING(S) FOUND IN THE INPUT INSTRUCTIONS
+
+
+
+
+SUMMARY OF ANALYSIS
+
+Number of groups                                                 1
+Number of observations                                        2204
+
+Number of dependent variables                                    1
+Number of independent variables                                  3
+Number of continuous latent variables                            0
+
+Observed dependent variables
+
+  Continuous
+   T0TA
+
+Observed independent variables
+   LOCATION    LOCATION    T0SCS
+
+Variables with special functions
+
+  Cluster variable      ID
+
+  Within variables
+   LOCATION    LOCATION    T0SCS
+
+  Centering (GROUPMEAN)
+   T0SCS
+
+
+Estimator                                                      MLR
+Information matrix                                        OBSERVED
+Maximum number of iterations                                   100
+Convergence criterion                                    0.100D-05
+Maximum number of EM iterations                                500
+Convergence criteria for the EM algorithm
+  Loglikelihood change                                   0.100D-02
+  Relative loglikelihood change                          0.100D-05
+  Derivative                                             0.100D-03
+Minimum variance                                         0.100D-03
+Maximum number of steepest descent iterations                   20
+Maximum number of iterations for H1                           2000
+Convergence criterion for H1                             0.100D-03
+Optimization algorithm                                         EMA
+
+Input data file(s)
+  C:\Users\Administrator\Desktop\Study 2\SE SCS TA Study 2 Data.dat
+Input data format  FREE
+
+
+SUMMARY OF DATA
+
+     Number of missing data patterns             1
+     Number of clusters                         80
+
+     Average cluster size       27.550
+
+     Estimated Intraclass Correlations for the Y Variables
+
+                Intraclass
+     Variable  Correlation
+
+     T0TA         0.688
+
+
+
+COVARIANCE COVERAGE OF DATA
+
+Minimum covariance coverage value   0.100
+
+
+     PROPORTION OF DATA PRESENT
+
+
+           Covariance Coverage
+              T0TA          LOCATION      LOCATION      T0SCS
+              ________      ________      ________      ________
+ T0TA           1.000
+ LOCATION       1.000         1.000
+ LOCATION       1.000         1.000         1.000
+ T0SCS          1.000         1.000         1.000         1.000
+
+
+SAMPLE STATISTICS
+
+NOTE:  The sample statistics for within and between refer to the
+       maximum-likelihood estimated within and between covariance
+       matrices, respectively.
+
+
+     ESTIMATED SAMPLE STATISTICS FOR WITHIN
+
+
+           Means
+              T0TA          LOCATION      LOCATION      T0SCS
+              ________      ________      ________      ________
+                0.000         0.271         0.261         0.000
+
+
+           Covariances
+              T0TA          LOCATION      LOCATION      T0SCS
+              ________      ________      ________      ________
+ T0TA           3.076
+ LOCATION      -0.083         0.198
+ LOCATION      -0.026        -0.071         0.193
+ T0SCS          0.128         0.014        -0.002         1.817
+
+
+           Correlations
+              T0TA          LOCATION      LOCATION      T0SCS
+              ________      ________      ________      ________
+ T0TA           1.000
+ LOCATION      -0.107         1.000
+ LOCATION      -0.034        -0.363         1.000
+ T0SCS          0.054         0.024        -0.004         1.000
+
+
+     ESTIMATED SAMPLE STATISTICS FOR BETWEEN
+
+
+           Means
+              T0TA          LOCATION      LOCATION      T0SCS
+              ________      ________      ________      ________
+                9.166         0.000         0.000         0.000
+
+
+           Covariances
+              T0TA          LOCATION      LOCATION      T0SCS
+              ________      ________      ________      ________
+ T0TA           6.796
+ LOCATION       0.000         0.000
+ LOCATION       0.000         0.000         0.000
+ T0SCS          0.000         0.000         0.000         0.000
+
+
+           Correlations
+              T0TA          LOCATION      LOCATION      T0SCS
+              ________      ________      ________      ________
+ T0TA           1.000
+ LOCATION       0.000         0.000
+ LOCATION       0.000         0.000         0.000
+ T0SCS          0.000         0.000         0.000         0.000
+
+
+     MAXIMUM LOG-LIKELIHOOD VALUE FOR THE UNRESTRICTED (H1) MODEL IS -4508.042
+
+
+UNIVARIATE SAMPLE STATISTICS
+
+
+     UNIVARIATE HIGHER-ORDER MOMENT DESCRIPTIVE STATISTICS
+
+         Variable/         Mean/     Skewness/   Minimum/ % with                Percentiles
+        Sample Size      Variance    Kurtosis    Maximum  Min/Max      20%/60%    40%/80%    Median
+
+     T0TA                  9.210       0.454       4.000   11.25%       8.000      8.000      8.000
+            2204.000       9.782       0.313      20.000    0.36%       9.000     12.000
+     LOCATION_2            0.271       1.029       0.000   72.87%       0.000      0.000      0.000
+            2204.000       0.198      -0.942       1.000   27.13%       0.000      1.000
+     LOCATION_3            0.261       1.086       0.000   73.87%       0.000      0.000      0.000
+            2204.000       0.193      -0.820       1.000   26.13%       0.000      1.000
+     T0SCS                 0.000      -0.489     -11.586    0.05%      -0.793     -0.103      0.000
+            2204.000       1.817       5.836       6.739    0.05%       0.120      0.800
+
+
+THE MODEL ESTIMATION TERMINATED NORMALLY
+
+
+
+MODEL FIT INFORMATION
+
+Number of Free Parameters                        6
+
+Loglikelihood
+
+          H0 Value                       -4508.042
+          H0 Scaling Correction Factor      4.7535
+            for MLR
+          H1 Value                       -4508.042
+          H1 Scaling Correction Factor      4.7535
+            for MLR
+
+Information Criteria
+
+          Akaike (AIC)                    9028.084
+          Bayesian (BIC)                  9062.272
+          Sample-Size Adjusted BIC        9043.209
+            (n* = (n + 2) / 24)
+
+Chi-Square Test of Model Fit
+
+          Value                              0.001*
+          Degrees of Freedom                     0
+          P-Value                           0.0000
+          Scaling Correction Factor         1.0000
+            for MLR
+
+*   The chi-square value for MLM, MLMV, MLR, ULSMV, WLSM and WLSMV cannot be used
+    for chi-square difference testing in the regular way.  MLM, MLR and WLSM
+    chi-square difference testing is described on the Mplus website.  MLMV, WLSMV,
+    and ULSMV difference testing is done using the DIFFTEST option.
+
+RMSEA (Root Mean Square Error Of Approximation)
+
+          Estimate                           0.000
+
+CFI/TLI
+
+          CFI                                1.000
+          TLI                                1.000
+
+Chi-Square Test of Model Fit for the Baseline Model
+
+          Value                             18.481
+          Degrees of Freedom                     3
+          P-Value                           0.0004
+
+SRMR (Standardized Root Mean Square Residual)
+
+          Value for Within                   0.000
+          Value for Between                  0.000
+
+
+
+MODEL RESULTS
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+Within Level
+
+ T0TA       ON
+    LOCATION_2        -0.546      0.152     -3.585      0.000
+    LOCATION_3        -0.334      0.097     -3.450      0.001
+    T0SCS              0.075      0.057      1.298      0.194
+
+ Residual Variances
+    T0TA               3.012      0.402      7.491      0.000
+
+Between Level
+
+ Means
+    T0TA               9.400      0.305     30.842      0.000
+
+ Variances
+    T0TA               6.797      1.116      6.092      0.000
+
+
+QUALITY OF NUMERICAL RESULTS
+
+     Condition Number for the Information Matrix              0.159E-02
+       (ratio of smallest to largest eigenvalue)
+
+
+CONFIDENCE INTERVALS OF MODEL RESULTS
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+Within Level
+
+ T0TA     ON
+    LOCATION_2      -0.938      -0.844      -0.796      -0.546      -0.295      -0.247      -0.154
+    LOCATION_3      -0.583      -0.524      -0.493      -0.334      -0.175      -0.144      -0.085
+    T0SCS           -0.073      -0.038      -0.020       0.075       0.169       0.187       0.222
+
+ Residual Variances
+    T0TA             1.976       2.224       2.351       3.012       3.673       3.800       4.048
+
+Between Level
+
+ Means
+    T0TA             8.615       8.803       8.899       9.400       9.902       9.998      10.185
+
+ Variances
+    T0TA             3.923       4.610       4.961       6.797       8.632       8.983       9.671
+
+
+DIAGRAM INFORMATION
+
+  Mplus diagrams are currently not available for multilevel analysis.
+  No diagram output was produced.
+
+
+     Beginning Time:  15:44:32
+        Ending Time:  15:44:32
+       Elapsed Time:  00:00:00
+
+
+
+MUTHEN & MUTHEN
+3463 Stoner Ave.
+Los Angeles, CA  90066
+
+Tel: (310) 391-9971
+Fax: (310) 391-8971
+Web: www.StatModel.com
+Support: Support@StatModel.com
+
+Copyright (c) 1998-2019 Muthen & Muthen
