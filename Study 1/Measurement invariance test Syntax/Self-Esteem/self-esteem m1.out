@@ -1,0 +1,1520 @@
+Mplus VERSION 8.3
+MUTHEN & MUTHEN
+03/09/2026  12:03 PM
+
+INPUT INSTRUCTIONS
+
+  DATA:FILE IS C:\Users\Administrator\Desktop\Study 1\SE SCS TA_Study 1 Data.dat;
+
+  VARIABLE:
+  NAMES ARE
+  ID
+  Age
+  Major
+  Sex
+  Grade
+  Economics
+  Q1
+  Q2
+  Q3
+  Q4
+  T1SC1
+  T1SC2
+  T1SC3
+  T1SC4
+  T1SC5
+  T1SC6
+  T1SC7
+  T1SC8
+  T1SC9
+  T1SC10
+  T1SC11
+  T1SC12
+  T1SC13
+  T1SC14
+  T1SC15
+  T1SC16
+  T1SC17
+  T1SC18
+  T1SC19
+  T1SC20
+  T1SC21
+  T1SC22
+  T1SC23
+  T1SC24
+  T1SC25
+  T1SC26
+  T1SelfEfficay1
+  T1SelfEfficay2
+  T1SelfEfficay3
+  T1SelfEfficay4
+  T1SelfEfficay5
+  T1SelfEfficay6
+  T1SelfEfficay7
+  T1SelfEfficay8
+  T1SelfEfficay9
+  T1SelfEfficay10
+  T1SelfEsteem1
+  T1SelfEsteem2
+  T1SelfEsteem3
+  T1SelfEsteem4
+  T1SelfEsteem5
+  T1SelfEsteem6
+  T1SelfEsteem7
+  T1SelfEsteem8
+  T1SelfEsteem9
+  T1SelfEsteem10
+  T1TA1
+  T1TA2
+  T1TA3
+  T1TA4
+  T1TA5
+  T1TA6
+  T1TA7
+  T1TA8
+  T1TA9
+  T1TA10
+  T1TA11
+  T1TA12
+  T1TA13
+  T1TA14
+  T1TA15
+  T1TA16
+  T1TA17
+  T1TA18
+  T1TA19
+  T1TA20
+  T2SC1
+  T2SC2
+  T2SC3
+  T2SC4
+  T2SC5
+  T2SC6
+  T2SC7
+  T2SC8
+  T2SC9
+  T2SC10
+  T2SC11
+  T2SC12
+  T2SC13
+  T2SC14
+  T2SC15
+  T2SC16
+  T2SC17
+  T2SC18
+  T2SC19
+  T2SC20
+  T2SC21
+  T2SC22
+  T2SC23
+  T2SC24
+  T2SC25
+  T2SC26
+  T2SelfEfficay1
+  T2SelfEfficay2
+  T2SelfEfficay3
+  T2SelfEfficay4
+  T2SelfEfficay5
+  T2SelfEfficay6
+  T2SelfEfficay7
+  T2SelfEfficay8
+  T2SelfEfficay9
+  T2SelfEfficay10
+  T2SelfEsteem1
+  T2SelfEsteem2
+  T2SelfEsteem3
+  T2SelfEsteem4
+  T2SelfEsteem5
+  T2SelfEsteem6
+  T2SelfEsteem7
+  T2SelfEsteem8
+  T2SelfEsteem9
+  T2SelfEsteem10
+  T2TA1
+  T2TA2
+  T2TA3
+  T2TA4
+  T2TA5
+  T2TA6
+  T2TA7
+  T2TA8
+  T2TA9
+  T2TA10
+  T2TA11
+  T2TA12
+  T2TA13
+  T2TA14
+  T2TA15
+  T2TA16
+  T2TA17
+  T2TA18
+  T2TA19
+  T2TA20
+  Male_n2
+  Grade_n2
+  Q1_n2
+  Q2_n2
+  Q3_n3
+  Q4_n3
+  Major_n2
+  T1SelfEsteem2_R
+  T1SelfEsteem4_R
+  T1SelfEsteem6_R
+  T1SelfEsteem8_R
+  T1SelfEsteem10_R
+  T2SelfEsteem2_R
+  T2SelfEsteem4_R
+  T2SelfEsteem6_R
+  T2SelfEsteem8_R
+  T2SelfEsteem10_R
+  T1TA1_R
+  T2TA1_R
+  T1SC1_R
+  T1SC8_R
+  T1S11_R
+  T1SC16_R
+  T1SC21_R
+  T1SC4_R
+  T1SC13_R
+  T1SC18_R
+  T1SC25_R
+  T1SC2_R
+  T1SC6_R
+  T1SC20_R
+  T1SC24_R
+  T2SC1_R
+  T2SC8_R
+  T2S11_R
+  T2SC16_R
+  T2SC21_R
+  T2SC4_R
+  T2SC13_R
+  T2SC18_R
+  T2SC25_R
+  T2SC2_R
+  T2SC6_R
+  T2SC20_R
+  T2SC24_R;
+
+  USEVAR ARE
+  T1SelfEsteem1
+  T1SelfEsteem2_R
+  T1SelfEsteem3
+  T1SelfEsteem4_R
+  T1SelfEsteem5
+  T1SelfEsteem6_R
+  T1SelfEsteem7
+  T1SelfEsteem8_R
+  T1SelfEsteem9
+  T1SelfEsteem10_R
+  T2SelfEsteem1
+  T2SelfEsteem2_R
+  T2SelfEsteem3
+  T2SelfEsteem4_R
+  T2SelfEsteem5
+  T2SelfEsteem6_R
+  T2SelfEsteem7
+  T2SelfEsteem8_R
+  T2SelfEsteem9
+  T2SelfEsteem10_R;
+
+  ANALYSIS:
+  estimator = MLM;
+
+  MODEL:
+  !CFT of Self Esteem
+  T1SE1 by
+  T1SelfEsteem1(1011)
+  T1SelfEsteem3(1021)
+  T1SelfEsteem5(1031)
+  T1SelfEsteem7(1041)
+  T1SelfEsteem9(1051);
+
+  T1SE2 by
+  T1SelfEsteem2_R(1061)
+  T1SelfEsteem4_R(1071)
+  T1SelfEsteem6_R(1081)
+  T1SelfEsteem8_R(1091)
+  T1SelfEsteem10_R(1101);
+
+  T2SE1 by
+  T2SelfEsteem1(1012)
+  T2SelfEsteem3(1022)
+  T2SelfEsteem5(1032)
+  T2SelfEsteem7(1042)
+  T2SelfEsteem9(1052);
+
+  T2SE2 by
+  T2SelfEsteem2_R(1062)
+  T2SelfEsteem4_R(1072)
+  T2SelfEsteem6_R(1082)
+  T2SelfEsteem8_R(1092)
+  T2SelfEsteem10_R(1102);
+
+  T1SelfEsteem1 pwith T2SelfEsteem1;
+  T1SelfEsteem2_R pwith T2SelfEsteem2_R;
+  T1SelfEsteem3 pwith T2SelfEsteem3;
+  T1SelfEsteem4_R pwith T2SelfEsteem4_R;
+  T1SelfEsteem5 pwith T2SelfEsteem5;
+  T1SelfEsteem6_R pwith T2SelfEsteem6_R;
+  T1SelfEsteem7 pwith T2SelfEsteem7;
+  T1SelfEsteem8_R pwith T2SelfEsteem8_R;
+  T1SelfEsteem9 pwith T2SelfEsteem9;
+  T1SelfEsteem10_R pwith T2SelfEsteem10_R;
+
+  !intercepts
+  [T1SelfEsteem1](i011);
+  [T1SelfEsteem2_R](i021);
+  [T1SelfEsteem3](i031);
+  [T1SelfEsteem4_R](i041);
+  [T1SelfEsteem5](i051);
+  [T1SelfEsteem6_R](i061);
+  [T1SelfEsteem7](i071);
+  [T1SelfEsteem8_R](i081);
+  [T1SelfEsteem9](i091);
+  [T1SelfEsteem10_R](i101);
+
+  [T2SelfEsteem1](i012);
+  [T2SelfEsteem2_R](i022);
+  [T2SelfEsteem3](i032);
+  [T2SelfEsteem4_R](i042);
+  [T2SelfEsteem5](i052);
+  [T2SelfEsteem6_R](i062);
+  [T2SelfEsteem7](i072);
+  [T2SelfEsteem8_R](i082);
+  [T2SelfEsteem9](i092);
+  [T2SelfEsteem10_R](i102);
+
+  OUTPUT:STANDARDIZED CINTERVAL MOD;
+
+
+
+*** WARNING in VARIABLE command
+  Note that only the first 8 characters of variable names are used in the output.
+  Shorten variable names to avoid any confusion.
+   1 WARNING(S) FOUND IN THE INPUT INSTRUCTIONS
+
+
+
+
+SUMMARY OF ANALYSIS
+
+Number of groups                                                 1
+Number of observations                                         393
+
+Number of dependent variables                                   20
+Number of independent variables                                  0
+Number of continuous latent variables                            4
+
+Observed dependent variables
+
+  Continuous
+   T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE
+   T1SELFESTE  T1SELFESTE  T1SELFESTE  T1SELFESTE  T2SELFESTE  T2SELFESTE
+   T2SELFESTE  T2SELFESTE  T2SELFESTE  T2SELFESTE  T2SELFESTE  T2SELFESTE
+   T2SELFESTE  T2SELFESTE
+
+Continuous latent variables
+   T1SE1       T1SE2       T2SE1       T2SE2
+
+
+Estimator                                                      MLM
+Information matrix                                        EXPECTED
+Maximum number of iterations                                  1000
+Convergence criterion                                    0.500D-04
+Maximum number of steepest descent iterations                   20
+
+Input data file(s)
+  C:\Users\Administrator\Desktop\Study 1\SE SCS TA_Study 1 Data.dat
+
+Input data format  FREE
+
+
+
+UNIVARIATE SAMPLE STATISTICS
+
+
+     UNIVARIATE HIGHER-ORDER MOMENT DESCRIPTIVE STATISTICS
+
+         Variable/         Mean/     Skewness/   Minimum/ % with                Percentiles
+        Sample Size      Variance    Kurtosis    Maximum  Min/Max      20%/60%    40%/80%    Median
+
+     T1SELFESTEEM1         2.924      -0.433       1.000    1.78%       3.000      3.000      3.000
+             393.000       0.371       0.982       4.000   13.23%       3.000      3.000
+     T1SELFESTEEM2_R       2.891      -0.214       1.000    3.05%       2.000      3.000      3.000
+             393.000       0.591      -0.469       4.000   21.63%       3.000      4.000
+     T1SELFESTEEM3         3.064      -0.300       1.000    1.02%       3.000      3.000      3.000
+             393.000       0.380       0.563       4.000   21.37%       3.000      4.000
+     T1SELFESTEEM4_R       2.613       0.141       1.000    5.09%       2.000      2.000      3.000
+             393.000       0.604      -0.524       4.000   13.23%       3.000      3.000
+     T1SELFESTEEM5         2.952      -0.306       1.000    0.76%       3.000      3.000      3.000
+             393.000       0.300       1.214       4.000   11.96%       3.000      3.000
+     T1SELFESTEEM6_R       2.361       0.409       1.000    8.14%       2.000      2.000      2.000
+             393.000       0.536      -0.033       4.000    7.12%       2.000      3.000
+     T1SELFESTEEM7         2.969      -0.332       1.000    1.27%       3.000      3.000      3.000
+             393.000       0.365       0.804       4.000   15.52%       3.000      3.000
+     T1SELFESTEEM8_R       2.700       0.019       1.000    3.82%       2.000      2.000      3.000
+             393.000       0.566      -0.476       4.000   13.99%       3.000      3.000
+     T1SELFESTEEM9         2.939      -0.247       1.000    1.27%       2.000      3.000      3.000
+             393.000       0.403       0.290       4.000   16.03%       3.000      3.000
+     T1SELFESTEEM10_       2.926      -0.183       1.000    2.80%       2.000      3.000      3.000
+             393.000       0.654      -0.788       4.000   26.46%       3.000      4.000
+     T2SELFESTEEM1         2.941      -0.284       1.000    0.51%       3.000      3.000      3.000
+             393.000       0.274       1.308       4.000   10.43%       3.000      3.000
+     T2SELFESTEEM2_R       2.863      -0.067       1.000    2.04%       2.000      3.000      3.000
+             393.000       0.556      -0.605       4.000   19.85%       3.000      3.000
+     T2SELFESTEEM3         2.992      -0.381       1.000    1.02%       3.000      3.000      3.000
+             393.000       0.298       1.716       4.000   13.49%       3.000      3.000
+     T2SELFESTEEM4_R       2.659       0.238       1.000    2.29%       2.000      2.000      3.000
+             393.000       0.515      -0.536       4.000   12.21%       3.000      3.000
+     T2SELFESTEEM5         2.954      -0.487       1.000    1.02%       3.000      3.000      3.000
+             393.000       0.273       2.120       4.000   10.43%       3.000      3.000
+     T2SELFESTEEM6_R       2.425       0.382       1.000    7.12%       2.000      2.000      2.000
+             393.000       0.565      -0.200       4.000    8.91%       3.000      3.000
+     T2SELFESTEEM7         2.969      -0.190       1.000    0.51%       3.000      3.000      3.000
+             393.000       0.310       0.819       4.000   13.49%       3.000      3.000
+     T2SELFESTEEM8_R       2.695      -0.047       1.000    4.07%       2.000      3.000      3.000
+             393.000       0.548      -0.366       4.000   12.72%       3.000      3.000
+     T2SELFESTEEM9         2.944      -0.178       1.000    0.76%       3.000      3.000      3.000
+             393.000       0.368       0.296       4.000   15.01%       3.000      3.000
+     T2SELFESTEEM10_       2.947      -0.252       1.000    2.29%       2.000      3.000      3.000
+             393.000       0.549      -0.363       4.000   22.65%       3.000      4.000
+
+
+THE MODEL ESTIMATION TERMINATED NORMALLY
+
+
+
+MODEL FIT INFORMATION
+
+Number of Free Parameters                       76
+
+Loglikelihood
+
+          H0 Value                       -5755.343
+          H1 Value                       -5646.246
+
+Information Criteria
+
+          Akaike (AIC)                   11662.687
+          Bayesian (BIC)                 11964.696
+          Sample-Size Adjusted BIC       11723.550
+            (n* = (n + 2) / 24)
+
+Chi-Square Test of Model Fit
+
+          Value                            168.508*
+          Degrees of Freedom                   154
+          P-Value                           0.2005
+          Scaling Correction Factor         1.2949
+            for MLM
+
+*   The chi-square value for MLM, MLMV, MLR, ULSMV, WLSM and WLSMV cannot be used
+    for chi-square difference testing in the regular way.  MLM, MLR and WLSM
+    chi-square difference testing is described on the Mplus website.  MLMV, WLSMV,
+    and ULSMV difference testing is done using the DIFFTEST option.
+
+RMSEA (Root Mean Square Error Of Approximation)
+
+          Estimate                           0.015
+          90 Percent C.I.                    0.000  0.029
+          Probability RMSEA <= .05           1.000
+
+CFI/TLI
+
+          CFI                                0.995
+          TLI                                0.994
+
+Chi-Square Test of Model Fit for the Baseline Model
+
+          Value                           3321.024
+          Degrees of Freedom                   190
+          P-Value                           0.0000
+
+SRMR (Standardized Root Mean Square Residual)
+
+          Value                              0.032
+
+
+
+MODEL RESULTS
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         1.000      0.000    999.000    999.000
+    T1SELFESTE         1.020      0.088     11.585      0.000
+    T1SELFESTE         0.961      0.079     12.180      0.000
+    T1SELFESTE         1.151      0.090     12.810      0.000
+    T1SELFESTE         1.071      0.094     11.393      0.000
+
+ T1SE2    BY
+    T1SELFESTE         1.000      0.000    999.000    999.000
+    T1SELFESTE         0.929      0.053     17.566      0.000
+    T1SELFESTE         0.767      0.058     13.321      0.000
+    T1SELFESTE         0.707      0.061     11.601      0.000
+    T1SELFESTE         1.074      0.048     22.247      0.000
+
+ T2SE1    BY
+    T2SELFESTE         1.000      0.000    999.000    999.000
+    T2SELFESTE         0.897      0.073     12.316      0.000
+    T2SELFESTE         0.942      0.066     14.196      0.000
+    T2SELFESTE         1.113      0.066     16.746      0.000
+    T2SELFESTE         1.191      0.075     15.879      0.000
+
+ T2SE2    BY
+    T2SELFESTE         1.000      0.000    999.000    999.000
+    T2SELFESTE         0.882      0.062     14.206      0.000
+    T2SELFESTE         0.820      0.068     12.102      0.000
+    T2SELFESTE         0.700      0.081      8.662      0.000
+    T2SELFESTE         1.035      0.063     16.467      0.000
+
+ T1SE2    WITH
+    T1SE1              0.188      0.025      7.585      0.000
+
+ T2SE1    WITH
+    T1SE1              0.126      0.018      7.077      0.000
+    T1SE2              0.156      0.020      7.801      0.000
+
+ T2SE2    WITH
+    T1SE1              0.148      0.020      7.357      0.000
+    T1SE2              0.300      0.028     10.591      0.000
+    T2SE1              0.130      0.020      6.385      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.025      0.010      2.530      0.011
+
+ T1SELFES WITH
+    T2SELFESTE        -0.011      0.013     -0.826      0.409
+
+ T1SELFES WITH
+    T2SELFESTE         0.063      0.015      4.118      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.054      0.015      3.515      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.022      0.009      2.355      0.019
+
+ T1SELFES WITH
+    T2SELFESTE         0.112      0.021      5.331      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.010      0.009      1.077      0.282
+
+ T1SELFES WITH
+    T2SELFESTE         0.086      0.025      3.457      0.001
+
+ T1SELFES WITH
+    T2SELFESTE         0.051      0.014      3.757      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.023      0.014      1.656      0.098
+
+ Intercepts
+    T1SELFESTE         2.924      0.031     95.187      0.000
+    T1SELFESTE         2.891      0.039     74.535      0.000
+    T1SELFESTE         3.064      0.031     98.500      0.000
+    T1SELFESTE         2.613      0.039     66.681      0.000
+    T1SELFESTE         2.952      0.028    106.750      0.000
+    T1SELFESTE         2.361      0.037     63.933      0.000
+    T1SELFESTE         2.969      0.030     97.374      0.000
+    T1SELFESTE         2.700      0.038     71.118      0.000
+    T1SELFESTE         2.939      0.032     91.732      0.000
+    T1SELFESTE         2.926      0.041     71.755      0.000
+    T2SELFESTE         2.941      0.026    111.415      0.000
+    T2SELFESTE         2.863      0.038     76.093      0.000
+    T2SELFESTE         2.992      0.028    108.732      0.000
+    T2SELFESTE         2.659      0.036     73.470      0.000
+    T2SELFESTE         2.954      0.026    112.146      0.000
+    T2SELFESTE         2.425      0.038     63.956      0.000
+    T2SELFESTE         2.969      0.028    105.814      0.000
+    T2SELFESTE         2.695      0.037     72.163      0.000
+    T2SELFESTE         2.944      0.031     96.160      0.000
+    T2SELFESTE         2.947      0.037     78.814      0.000
+
+ Variances
+    T1SE1              0.178      0.028      6.275      0.000
+    T1SE2              0.416      0.037     11.139      0.000
+    T2SE1              0.171      0.024      7.192      0.000
+    T2SE2              0.344      0.040      8.663      0.000
+
+ Residual Variances
+    T1SELFESTE         0.191      0.019     10.191      0.000
+    T1SELFESTE         0.175      0.019      8.975      0.000
+    T1SELFESTE         0.195      0.020      9.982      0.000
+    T1SELFESTE         0.244      0.023     10.771      0.000
+    T1SELFESTE         0.138      0.015      9.356      0.000
+    T1SELFESTE         0.284      0.022     13.133      0.000
+    T1SELFESTE         0.131      0.016      8.310      0.000
+    T1SELFESTE         0.365      0.034     10.652      0.000
+    T1SELFESTE         0.194      0.022      8.759      0.000
+    T1SELFESTE         0.172      0.020      8.465      0.000
+    T2SELFESTE         0.103      0.013      8.182      0.000
+    T2SELFESTE         0.212      0.035      6.100      0.000
+    T2SELFESTE         0.166      0.022      7.606      0.000
+    T2SELFESTE         0.247      0.021     11.559      0.000
+    T2SELFESTE         0.119      0.018      6.672      0.000
+    T2SELFESTE         0.331      0.026     12.657      0.000
+    T2SELFESTE         0.097      0.017      5.684      0.000
+    T2SELFESTE         0.382      0.043      8.805      0.000
+    T2SELFESTE         0.124      0.016      7.843      0.000
+    T2SELFESTE         0.181      0.019      9.683      0.000
+
+
+STANDARDIZED MODEL RESULTS
+
+
+STDYX Standardization
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         0.694      0.037     18.944      0.000
+    T1SELFESTE         0.697      0.033     20.961      0.000
+    T1SELFESTE         0.737      0.035     21.264      0.000
+    T1SELFESTE         0.801      0.028     29.005      0.000
+    T1SELFESTE         0.716      0.038     18.832      0.000
+
+ T1SE2    BY
+    T1SELFESTE         0.839      0.020     41.006      0.000
+    T1SELFESTE         0.772      0.026     29.953      0.000
+    T1SELFESTE         0.680      0.032     21.258      0.000
+    T1SELFESTE         0.602      0.044     13.744      0.000
+    T1SELFESTE         0.858      0.018     47.706      0.000
+
+ T2SE1    BY
+    T2SELFESTE         0.790      0.031     25.853      0.000
+    T2SELFESTE         0.673      0.045     14.998      0.000
+    T2SELFESTE         0.748      0.039     19.351      0.000
+    T2SELFESTE         0.828      0.031     27.115      0.000
+    T2SELFESTE         0.814      0.026     31.140      0.000
+
+ T2SE2    BY
+    T2SELFESTE         0.786      0.038     20.713      0.000
+    T2SELFESTE         0.721      0.032     22.500      0.000
+    T2SELFESTE         0.641      0.036     17.865      0.000
+    T2SELFESTE         0.553      0.059      9.415      0.000
+    T2SELFESTE         0.819      0.022     37.508      0.000
+
+ T1SE2    WITH
+    T1SE1              0.692      0.050     13.822      0.000
+
+ T2SE1    WITH
+    T1SE1              0.725      0.045     15.985      0.000
+    T1SE2              0.584      0.054     10.751      0.000
+
+ T2SE2    WITH
+    T1SE1              0.600      0.049     12.160      0.000
+    T1SE2              0.793      0.032     24.589      0.000
+    T2SE1              0.535      0.079      6.739      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.178      0.066      2.706      0.007
+
+ T1SELFES WITH
+    T2SELFESTE        -0.057      0.070     -0.810      0.418
+
+ T1SELFES WITH
+    T2SELFESTE         0.349      0.063      5.517      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.220      0.059      3.746      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.173      0.070      2.453      0.014
+
+ T1SELFES WITH
+    T2SELFESTE         0.366      0.055      6.658      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.089      0.080      1.115      0.265
+
+ T1SELFES WITH
+    T2SELFESTE         0.231      0.060      3.858      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.332      0.071      4.696      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.132      0.077      1.714      0.087
+
+ Intercepts
+    T1SELFESTE         4.813      0.217     22.142      0.000
+    T1SELFESTE         3.762      0.132     28.509      0.000
+    T1SELFESTE         4.968      0.197     25.220      0.000
+    T1SELFESTE         3.366      0.106     31.784      0.000
+    T1SELFESTE         5.372      0.252     21.326      0.000
+    T1SELFESTE         3.247      0.110     29.629      0.000
+    T1SELFESTE         4.903      0.216     22.701      0.000
+    T1SELFESTE         3.567      0.117     30.401      0.000
+    T1SELFESTE         4.661      0.195     23.945      0.000
+    T1SELFESTE         3.624      0.120     30.200      0.000
+    T2SELFESTE         5.615      0.259     21.657      0.000
+    T2SELFESTE         3.838      0.126     30.515      0.000
+    T2SELFESTE         5.427      0.261     20.816      0.000
+    T2SELFESTE         3.705      0.112     33.172      0.000
+    T2SELFESTE         5.674      0.300     18.891      0.000
+    T2SELFESTE         3.233      0.100     32.175      0.000
+    T2SELFESTE         5.340      0.231     23.097      0.000
+    T2SELFESTE         3.634      0.124     29.332      0.000
+    T2SELFESTE         4.863      0.195     24.952      0.000
+    T2SELFESTE         3.975      0.143     27.852      0.000
+
+ Variances
+    T1SE1              1.000      0.000    999.000    999.000
+    T1SE2              1.000      0.000    999.000    999.000
+    T2SE1              1.000      0.000    999.000    999.000
+    T2SE2              1.000      0.000    999.000    999.000
+
+ Residual Variances
+    T1SELFESTE         0.518      0.051     10.187      0.000
+    T1SELFESTE         0.296      0.034      8.616      0.000
+    T1SELFESTE         0.514      0.046     11.075      0.000
+    T1SELFESTE         0.405      0.040     10.179      0.000
+    T1SELFESTE         0.457      0.051      8.934      0.000
+    T1SELFESTE         0.538      0.043     12.373      0.000
+    T1SELFESTE         0.358      0.044      8.093      0.000
+    T1SELFESTE         0.638      0.053     12.090      0.000
+    T1SELFESTE         0.487      0.054      8.948      0.000
+    T1SELFESTE         0.264      0.031      8.567      0.000
+    T2SELFESTE         0.376      0.048      7.803      0.000
+    T2SELFESTE         0.382      0.060      6.400      0.000
+    T2SELFESTE         0.548      0.060      9.079      0.000
+    T2SELFESTE         0.480      0.046     10.401      0.000
+    T2SELFESTE         0.440      0.058      7.610      0.000
+    T2SELFESTE         0.589      0.046     12.799      0.000
+    T2SELFESTE         0.314      0.051      6.213      0.000
+    T2SELFESTE         0.694      0.065     10.667      0.000
+    T2SELFESTE         0.337      0.043      7.925      0.000
+    T2SELFESTE         0.330      0.036      9.223      0.000
+
+
+STDY Standardization
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         0.694      0.037     18.944      0.000
+    T1SELFESTE         0.697      0.033     20.961      0.000
+    T1SELFESTE         0.737      0.035     21.264      0.000
+    T1SELFESTE         0.801      0.028     29.005      0.000
+    T1SELFESTE         0.716      0.038     18.832      0.000
+
+ T1SE2    BY
+    T1SELFESTE         0.839      0.020     41.006      0.000
+    T1SELFESTE         0.772      0.026     29.953      0.000
+    T1SELFESTE         0.680      0.032     21.258      0.000
+    T1SELFESTE         0.602      0.044     13.744      0.000
+    T1SELFESTE         0.858      0.018     47.706      0.000
+
+ T2SE1    BY
+    T2SELFESTE         0.790      0.031     25.853      0.000
+    T2SELFESTE         0.673      0.045     14.998      0.000
+    T2SELFESTE         0.748      0.039     19.351      0.000
+    T2SELFESTE         0.828      0.031     27.115      0.000
+    T2SELFESTE         0.814      0.026     31.140      0.000
+
+ T2SE2    BY
+    T2SELFESTE         0.786      0.038     20.713      0.000
+    T2SELFESTE         0.721      0.032     22.500      0.000
+    T2SELFESTE         0.641      0.036     17.865      0.000
+    T2SELFESTE         0.553      0.059      9.415      0.000
+    T2SELFESTE         0.819      0.022     37.508      0.000
+
+ T1SE2    WITH
+    T1SE1              0.692      0.050     13.822      0.000
+
+ T2SE1    WITH
+    T1SE1              0.725      0.045     15.985      0.000
+    T1SE2              0.584      0.054     10.751      0.000
+
+ T2SE2    WITH
+    T1SE1              0.600      0.049     12.160      0.000
+    T1SE2              0.793      0.032     24.589      0.000
+    T2SE1              0.535      0.079      6.739      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.178      0.066      2.706      0.007
+
+ T1SELFES WITH
+    T2SELFESTE        -0.057      0.070     -0.810      0.418
+
+ T1SELFES WITH
+    T2SELFESTE         0.349      0.063      5.517      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.220      0.059      3.746      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.173      0.070      2.453      0.014
+
+ T1SELFES WITH
+    T2SELFESTE         0.366      0.055      6.658      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.089      0.080      1.115      0.265
+
+ T1SELFES WITH
+    T2SELFESTE         0.231      0.060      3.858      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.332      0.071      4.696      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.132      0.077      1.714      0.087
+
+ Intercepts
+    T1SELFESTE         4.813      0.217     22.142      0.000
+    T1SELFESTE         3.762      0.132     28.509      0.000
+    T1SELFESTE         4.968      0.197     25.220      0.000
+    T1SELFESTE         3.366      0.106     31.784      0.000
+    T1SELFESTE         5.372      0.252     21.326      0.000
+    T1SELFESTE         3.247      0.110     29.629      0.000
+    T1SELFESTE         4.903      0.216     22.701      0.000
+    T1SELFESTE         3.567      0.117     30.401      0.000
+    T1SELFESTE         4.661      0.195     23.945      0.000
+    T1SELFESTE         3.624      0.120     30.200      0.000
+    T2SELFESTE         5.615      0.259     21.657      0.000
+    T2SELFESTE         3.838      0.126     30.515      0.000
+    T2SELFESTE         5.427      0.261     20.816      0.000
+    T2SELFESTE         3.705      0.112     33.172      0.000
+    T2SELFESTE         5.674      0.300     18.891      0.000
+    T2SELFESTE         3.233      0.100     32.175      0.000
+    T2SELFESTE         5.340      0.231     23.097      0.000
+    T2SELFESTE         3.634      0.124     29.332      0.000
+    T2SELFESTE         4.863      0.195     24.952      0.000
+    T2SELFESTE         3.975      0.143     27.852      0.000
+
+ Variances
+    T1SE1              1.000      0.000    999.000    999.000
+    T1SE2              1.000      0.000    999.000    999.000
+    T2SE1              1.000      0.000    999.000    999.000
+    T2SE2              1.000      0.000    999.000    999.000
+
+ Residual Variances
+    T1SELFESTE         0.518      0.051     10.187      0.000
+    T1SELFESTE         0.296      0.034      8.616      0.000
+    T1SELFESTE         0.514      0.046     11.075      0.000
+    T1SELFESTE         0.405      0.040     10.179      0.000
+    T1SELFESTE         0.457      0.051      8.934      0.000
+    T1SELFESTE         0.538      0.043     12.373      0.000
+    T1SELFESTE         0.358      0.044      8.093      0.000
+    T1SELFESTE         0.638      0.053     12.090      0.000
+    T1SELFESTE         0.487      0.054      8.948      0.000
+    T1SELFESTE         0.264      0.031      8.567      0.000
+    T2SELFESTE         0.376      0.048      7.803      0.000
+    T2SELFESTE         0.382      0.060      6.400      0.000
+    T2SELFESTE         0.548      0.060      9.079      0.000
+    T2SELFESTE         0.480      0.046     10.401      0.000
+    T2SELFESTE         0.440      0.058      7.610      0.000
+    T2SELFESTE         0.589      0.046     12.799      0.000
+    T2SELFESTE         0.314      0.051      6.213      0.000
+    T2SELFESTE         0.694      0.065     10.667      0.000
+    T2SELFESTE         0.337      0.043      7.925      0.000
+    T2SELFESTE         0.330      0.036      9.223      0.000
+
+
+STD Standardization
+
+                                                    Two-Tailed
+                    Estimate       S.E.  Est./S.E.    P-Value
+
+ T1SE1    BY
+    T1SELFESTE         0.422      0.034     12.550      0.000
+    T1SELFESTE         0.430      0.029     14.805      0.000
+    T1SELFESTE         0.405      0.031     12.863      0.000
+    T1SELFESTE         0.485      0.030     16.036      0.000
+    T1SELFESTE         0.452      0.034     13.396      0.000
+
+ T1SE2    BY
+    T1SELFESTE         0.645      0.029     22.278      0.000
+    T1SELFESTE         0.599      0.032     18.892      0.000
+    T1SELFESTE         0.494      0.035     14.081      0.000
+    T1SELFESTE         0.456      0.038     11.989      0.000
+    T1SELFESTE         0.693      0.026     26.190      0.000
+
+ T2SE1    BY
+    T2SELFESTE         0.414      0.029     14.384      0.000
+    T2SELFESTE         0.371      0.032     11.590      0.000
+    T2SELFESTE         0.390      0.031     12.732      0.000
+    T2SELFESTE         0.461      0.026     17.489      0.000
+    T2SELFESTE         0.493      0.027     17.977      0.000
+
+ T2SE2    BY
+    T2SELFESTE         0.586      0.034     17.327      0.000
+    T2SELFESTE         0.517      0.033     15.636      0.000
+    T2SELFESTE         0.481      0.036     13.395      0.000
+    T2SELFESTE         0.410      0.045      9.083      0.000
+    T2SELFESTE         0.607      0.029     20.878      0.000
+
+ T1SE2    WITH
+    T1SE1              0.692      0.050     13.822      0.000
+
+ T2SE1    WITH
+    T1SE1              0.725      0.045     15.985      0.000
+    T1SE2              0.584      0.054     10.751      0.000
+
+ T2SE2    WITH
+    T1SE1              0.600      0.049     12.160      0.000
+    T1SE2              0.793      0.032     24.589      0.000
+    T2SE1              0.535      0.079      6.739      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.025      0.010      2.530      0.011
+
+ T1SELFES WITH
+    T2SELFESTE        -0.011      0.013     -0.826      0.409
+
+ T1SELFES WITH
+    T2SELFESTE         0.063      0.015      4.118      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.054      0.015      3.515      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.022      0.009      2.355      0.019
+
+ T1SELFES WITH
+    T2SELFESTE         0.112      0.021      5.331      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.010      0.009      1.077      0.282
+
+ T1SELFES WITH
+    T2SELFESTE         0.086      0.025      3.457      0.001
+
+ T1SELFES WITH
+    T2SELFESTE         0.051      0.014      3.757      0.000
+
+ T1SELFES WITH
+    T2SELFESTE         0.023      0.014      1.656      0.098
+
+ Intercepts
+    T1SELFESTE         2.924      0.031     95.187      0.000
+    T1SELFESTE         2.891      0.039     74.535      0.000
+    T1SELFESTE         3.064      0.031     98.500      0.000
+    T1SELFESTE         2.613      0.039     66.681      0.000
+    T1SELFESTE         2.952      0.028    106.750      0.000
+    T1SELFESTE         2.361      0.037     63.933      0.000
+    T1SELFESTE         2.969      0.030     97.374      0.000
+    T1SELFESTE         2.700      0.038     71.118      0.000
+    T1SELFESTE         2.939      0.032     91.732      0.000
+    T1SELFESTE         2.926      0.041     71.755      0.000
+    T2SELFESTE         2.941      0.026    111.415      0.000
+    T2SELFESTE         2.863      0.038     76.093      0.000
+    T2SELFESTE         2.992      0.028    108.732      0.000
+    T2SELFESTE         2.659      0.036     73.470      0.000
+    T2SELFESTE         2.954      0.026    112.146      0.000
+    T2SELFESTE         2.425      0.038     63.956      0.000
+    T2SELFESTE         2.969      0.028    105.814      0.000
+    T2SELFESTE         2.695      0.037     72.163      0.000
+    T2SELFESTE         2.944      0.031     96.160      0.000
+    T2SELFESTE         2.947      0.037     78.814      0.000
+
+ Variances
+    T1SE1              1.000      0.000    999.000    999.000
+    T1SE2              1.000      0.000    999.000    999.000
+    T2SE1              1.000      0.000    999.000    999.000
+    T2SE2              1.000      0.000    999.000    999.000
+
+ Residual Variances
+    T1SELFESTE         0.191      0.019     10.191      0.000
+    T1SELFESTE         0.175      0.019      8.975      0.000
+    T1SELFESTE         0.195      0.020      9.982      0.000
+    T1SELFESTE         0.244      0.023     10.771      0.000
+    T1SELFESTE         0.138      0.015      9.356      0.000
+    T1SELFESTE         0.284      0.022     13.133      0.000
+    T1SELFESTE         0.131      0.016      8.310      0.000
+    T1SELFESTE         0.365      0.034     10.652      0.000
+    T1SELFESTE         0.194      0.022      8.759      0.000
+    T1SELFESTE         0.172      0.020      8.465      0.000
+    T2SELFESTE         0.103      0.013      8.182      0.000
+    T2SELFESTE         0.212      0.035      6.100      0.000
+    T2SELFESTE         0.166      0.022      7.606      0.000
+    T2SELFESTE         0.247      0.021     11.559      0.000
+    T2SELFESTE         0.119      0.018      6.672      0.000
+    T2SELFESTE         0.331      0.026     12.657      0.000
+    T2SELFESTE         0.097      0.017      5.684      0.000
+    T2SELFESTE         0.382      0.043      8.805      0.000
+    T2SELFESTE         0.124      0.016      7.843      0.000
+    T2SELFESTE         0.181      0.019      9.683      0.000
+
+
+R-SQUARE
+
+    Observed                                        Two-Tailed
+    Variable        Estimate       S.E.  Est./S.E.    P-Value
+
+    T1SELFES           0.482      0.051      9.472      0.000
+    T1SELFES           0.704      0.034     20.503      0.000
+    T1SELFES           0.486      0.046     10.480      0.000
+    T1SELFES           0.595      0.040     14.977      0.000
+    T1SELFES           0.543      0.051     10.632      0.000
+    T1SELFES           0.462      0.043     10.629      0.000
+    T1SELFES           0.642      0.044     14.503      0.000
+    T1SELFES           0.362      0.053      6.872      0.000
+    T1SELFES           0.513      0.054      9.416      0.000
+    T1SELFES           0.736      0.031     23.853      0.000
+    T2SELFES           0.624      0.048     12.927      0.000
+    T2SELFES           0.618      0.060     10.356      0.000
+    T2SELFES           0.452      0.060      7.499      0.000
+    T2SELFES           0.520      0.046     11.250      0.000
+    T2SELFES           0.560      0.058      9.675      0.000
+    T2SELFES           0.411      0.046      8.932      0.000
+    T2SELFES           0.686      0.051     13.557      0.000
+    T2SELFES           0.306      0.065      4.708      0.000
+    T2SELFES           0.663      0.043     15.570      0.000
+    T2SELFES           0.670      0.036     18.754      0.000
+
+
+QUALITY OF NUMERICAL RESULTS
+
+     Condition Number for the Information Matrix              0.797E-03
+       (ratio of smallest to largest eigenvalue)
+
+
+CONFIDENCE INTERVALS OF MODEL RESULTS
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SELFESTE       0.793       0.847       0.875       1.020       1.165       1.192       1.247
+    T1SELFESTE       0.757       0.806       0.831       0.961       1.090       1.115       1.164
+    T1SELFESTE       0.919       0.975       1.003       1.151       1.299       1.327       1.382
+    T1SELFESTE       0.829       0.887       0.916       1.071       1.225       1.255       1.313
+
+ T1SE2    BY
+    T1SELFESTE       1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SELFESTE       0.793       0.826       0.842       0.929       1.016       1.033       1.066
+    T1SELFESTE       0.619       0.654       0.672       0.767       0.861       0.880       0.915
+    T1SELFESTE       0.550       0.587       0.607       0.707       0.807       0.826       0.864
+    T1SELFESTE       0.950       0.980       0.995       1.074       1.154       1.169       1.199
+
+ T2SE1    BY
+    T2SELFESTE       1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SELFESTE       0.709       0.754       0.777       0.897       1.016       1.039       1.084
+    T2SELFESTE       0.771       0.812       0.833       0.942       1.051       1.072       1.113
+    T2SELFESTE       0.942       0.983       1.004       1.113       1.223       1.244       1.285
+    T2SELFESTE       0.998       1.044       1.068       1.191       1.315       1.338       1.385
+
+ T2SE2    BY
+    T2SELFESTE       1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SELFESTE       0.722       0.761       0.780       0.882       0.984       1.004       1.042
+    T2SELFESTE       0.646       0.687       0.709       0.820       0.932       0.953       0.995
+    T2SELFESTE       0.492       0.541       0.567       0.700       0.833       0.858       0.908
+    T2SELFESTE       0.873       0.912       0.932       1.035       1.138       1.158       1.197
+
+ T1SE2    WITH
+    T1SE1            0.124       0.139       0.147       0.188       0.229       0.237       0.252
+
+ T2SE1    WITH
+    T1SE1            0.080       0.091       0.097       0.126       0.156       0.161       0.172
+    T1SE2            0.104       0.117       0.123       0.156       0.188       0.195       0.207
+
+ T2SE2    WITH
+    T1SE1            0.096       0.109       0.115       0.148       0.182       0.188       0.200
+    T1SE2            0.227       0.244       0.253       0.300       0.346       0.355       0.373
+    T2SE1            0.077       0.090       0.096       0.130       0.163       0.170       0.182
+
+ T1SELFES WITH
+    T2SELFESTE       0.000       0.006       0.009       0.025       0.041       0.044       0.051
+
+ T1SELFES WITH
+    T2SELFESTE      -0.045      -0.037      -0.033      -0.011       0.011       0.015       0.023
+
+ T1SELFES WITH
+    T2SELFESTE       0.024       0.033       0.038       0.063       0.088       0.093       0.102
+
+ T1SELFES WITH
+    T2SELFESTE       0.014       0.024       0.029       0.054       0.079       0.084       0.094
+
+ T1SELFES WITH
+    T2SELFESTE      -0.002       0.004       0.007       0.022       0.038       0.041       0.046
+
+ T1SELFES WITH
+    T2SELFESTE       0.058       0.071       0.078       0.112       0.147       0.154       0.167
+
+ T1SELFES WITH
+    T2SELFESTE      -0.014      -0.008      -0.005       0.010       0.025       0.028       0.034
+
+ T1SELFES WITH
+    T2SELFESTE       0.022       0.037       0.045       0.086       0.127       0.135       0.151
+
+ T1SELFES WITH
+    T2SELFESTE       0.016       0.025       0.029       0.051       0.074       0.078       0.087
+
+ T1SELFES WITH
+    T2SELFESTE      -0.013      -0.004       0.000       0.023       0.047       0.051       0.060
+
+ Intercepts
+    T1SELFES         2.845       2.863       2.873       2.924       2.974       2.984       3.003
+    T1SELFES         2.791       2.815       2.827       2.891       2.954       2.967       2.990
+    T1SELFES         2.983       3.003       3.012       3.064       3.115       3.125       3.144
+    T1SELFES         2.512       2.536       2.549       2.613       2.678       2.690       2.714
+    T1SELFES         2.880       2.897       2.906       2.952       2.997       3.006       3.023
+    T1SELFES         2.266       2.289       2.301       2.361       2.422       2.434       2.456
+    T1SELFES         2.891       2.910       2.919       2.969       3.020       3.029       3.048
+    T1SELFES         2.602       2.625       2.637       2.700       2.762       2.774       2.798
+    T1SELFES         2.856       2.876       2.886       2.939       2.992       3.002       3.021
+    T1SELFES         2.821       2.846       2.859       2.926       2.993       3.006       3.031
+    T2SELFES         2.873       2.890       2.898       2.941       2.985       2.993       3.009
+    T2SELFES         2.766       2.789       2.801       2.863       2.924       2.936       2.959
+    T2SELFES         2.921       2.938       2.947       2.992       3.038       3.046       3.063
+    T2SELFES         2.566       2.588       2.599       2.659       2.719       2.730       2.752
+    T2SELFES         2.886       2.903       2.911       2.954       2.998       3.006       3.022
+    T2SELFES         2.327       2.351       2.363       2.425       2.487       2.499       2.523
+    T2SELFES         2.897       2.914       2.923       2.969       3.016       3.024       3.042
+    T2SELFES         2.598       2.621       2.633       2.695       2.756       2.768       2.791
+    T2SELFES         2.865       2.884       2.894       2.944       2.994       3.004       3.023
+    T2SELFES         2.850       2.873       2.885       2.947       3.008       3.020       3.043
+
+ Variances
+    T1SE1            0.105       0.122       0.131       0.178       0.224       0.233       0.251
+    T1SE2            0.320       0.343       0.354       0.416       0.477       0.489       0.512
+    T2SE1            0.110       0.124       0.132       0.171       0.210       0.218       0.232
+    T2SE2            0.242       0.266       0.279       0.344       0.409       0.422       0.446
+
+ Residual Variances
+    T1SELFES         0.143       0.154       0.160       0.191       0.222       0.228       0.240
+    T1SELFES         0.125       0.137       0.143       0.175       0.207       0.213       0.225
+    T1SELFES         0.145       0.157       0.163       0.195       0.228       0.234       0.246
+    T1SELFES         0.186       0.200       0.207       0.244       0.281       0.288       0.302
+    T1SELFES         0.100       0.109       0.114       0.138       0.162       0.167       0.176
+    T1SELFES         0.229       0.242       0.249       0.284       0.320       0.327       0.340
+    T1SELFES         0.091       0.100       0.105       0.131       0.157       0.162       0.172
+    T1SELFES         0.277       0.298       0.309       0.365       0.422       0.432       0.454
+    T1SELFES         0.137       0.150       0.157       0.194       0.230       0.237       0.251
+    T1SELFES         0.120       0.132       0.139       0.172       0.206       0.212       0.225
+    T2SELFES         0.071       0.079       0.083       0.103       0.124       0.128       0.136
+    T2SELFES         0.123       0.144       0.155       0.212       0.270       0.281       0.302
+    T2SELFES         0.110       0.124       0.130       0.166       0.203       0.209       0.223
+    T2SELFES         0.192       0.206       0.212       0.247       0.283       0.289       0.303
+    T2SELFES         0.073       0.084       0.090       0.119       0.149       0.154       0.165
+    T2SELFES         0.264       0.280       0.288       0.331       0.374       0.383       0.399
+    T2SELFES         0.053       0.064       0.069       0.097       0.125       0.131       0.141
+    T2SELFES         0.270       0.297       0.310       0.382       0.453       0.466       0.493
+    T2SELFES         0.083       0.093       0.098       0.124       0.150       0.155       0.164
+    T2SELFES         0.133       0.144       0.150       0.181       0.212       0.218       0.229
+
+
+CONFIDENCE INTERVALS OF STANDARDIZED MODEL RESULTS
+
+
+STDYX Standardization
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       0.600       0.622       0.634       0.694       0.754       0.766       0.789
+    T1SELFESTE       0.612       0.632       0.643       0.697       0.752       0.762       0.783
+    T1SELFESTE       0.648       0.669       0.680       0.737       0.794       0.805       0.826
+    T1SELFESTE       0.730       0.747       0.756       0.801       0.847       0.855       0.872
+    T1SELFESTE       0.618       0.642       0.654       0.716       0.779       0.791       0.814
+
+ T1SE2    BY
+    T1SELFESTE       0.786       0.799       0.805       0.839       0.873       0.879       0.892
+    T1SELFESTE       0.705       0.721       0.729       0.772       0.814       0.822       0.838
+    T1SELFESTE       0.597       0.617       0.627       0.680       0.732       0.742       0.762
+    T1SELFESTE       0.489       0.516       0.530       0.602       0.674       0.688       0.715
+    T1SELFESTE       0.811       0.823       0.828       0.858       0.887       0.893       0.904
+
+ T2SE1    BY
+    T2SELFESTE       0.711       0.730       0.739       0.790       0.840       0.850       0.868
+    T2SELFESTE       0.557       0.585       0.599       0.673       0.746       0.760       0.788
+    T2SELFESTE       0.649       0.672       0.685       0.748       0.812       0.824       0.848
+    T2SELFESTE       0.749       0.768       0.778       0.828       0.878       0.888       0.907
+    T2SELFESTE       0.747       0.763       0.771       0.814       0.857       0.865       0.881
+
+ T2SE2    BY
+    T2SELFESTE       0.688       0.712       0.724       0.786       0.849       0.861       0.884
+    T2SELFESTE       0.638       0.658       0.668       0.721       0.774       0.784       0.803
+    T2SELFESTE       0.549       0.571       0.582       0.641       0.700       0.711       0.734
+    T2SELFESTE       0.402       0.438       0.457       0.553       0.650       0.669       0.705
+    T2SELFESTE       0.763       0.776       0.783       0.819       0.855       0.862       0.875
+
+ T1SE2    WITH
+    T1SE1            0.563       0.593       0.609       0.692       0.774       0.790       0.820
+
+ T2SE1    WITH
+    T1SE1            0.608       0.636       0.650       0.725       0.799       0.813       0.841
+    T1SE2            0.444       0.477       0.494       0.584       0.673       0.690       0.723
+
+ T2SE2    WITH
+    T1SE1            0.473       0.504       0.519       0.600       0.682       0.697       0.728
+    T1SE2            0.710       0.730       0.740       0.793       0.846       0.857       0.876
+    T2SE1            0.331       0.380       0.405       0.535       0.666       0.691       0.740
+
+ T1SELFES WITH
+    T2SELFESTE       0.009       0.049       0.070       0.178       0.287       0.307       0.348
+
+ T1SELFES WITH
+    T2SELFESTE      -0.237      -0.194      -0.172      -0.057       0.058       0.080       0.123
+
+ T1SELFES WITH
+    T2SELFESTE       0.186       0.225       0.245       0.349       0.453       0.473       0.512
+
+ T1SELFES WITH
+    T2SELFESTE       0.069       0.105       0.123       0.220       0.317       0.335       0.371
+
+ T1SELFES WITH
+    T2SELFESTE      -0.009       0.035       0.057       0.173       0.289       0.311       0.354
+
+ T1SELFES WITH
+    T2SELFESTE       0.224       0.258       0.276       0.366       0.456       0.474       0.507
+
+ T1SELFES WITH
+    T2SELFESTE      -0.117      -0.067      -0.042       0.089       0.220       0.245       0.294
+
+ T1SELFES WITH
+    T2SELFESTE       0.077       0.114       0.133       0.231       0.330       0.348       0.385
+
+ T1SELFES WITH
+    T2SELFESTE       0.150       0.193       0.216       0.332       0.448       0.470       0.514
+
+ T1SELFES WITH
+    T2SELFESTE      -0.066      -0.019       0.005       0.132       0.259       0.283       0.331
+
+ Intercepts
+    T1SELFES         4.253       4.387       4.455       4.813       5.171       5.239       5.373
+    T1SELFES         3.422       3.504       3.545       3.762       3.979       4.021       4.102
+    T1SELFES         4.460       4.582       4.644       4.968       5.292       5.354       5.475
+    T1SELFES         3.093       3.158       3.191       3.366       3.540       3.573       3.638
+    T1SELFES         4.723       4.878       4.957       5.372       5.786       5.865       6.021
+    T1SELFES         2.965       3.032       3.067       3.247       3.427       3.462       3.529
+    T1SELFES         4.347       4.480       4.548       4.903       5.258       5.326       5.459
+    T1SELFES         3.265       3.337       3.374       3.567       3.760       3.797       3.869
+    T1SELFES         4.159       4.279       4.340       4.661       4.981       5.042       5.162
+    T1SELFES         3.315       3.389       3.426       3.624       3.821       3.859       3.933
+    T2SELFES         4.948       5.107       5.189       5.615       6.042       6.124       6.283
+    T2SELFES         3.514       3.591       3.631       3.838       4.045       4.084       4.162
+    T2SELFES         4.756       4.916       4.998       5.427       5.856       5.938       6.099
+    T2SELFES         3.417       3.486       3.521       3.705       3.888       3.924       3.992
+    T2SELFES         4.901       5.086       5.180       5.674       6.169       6.263       6.448
+    T2SELFES         2.974       3.036       3.068       3.233       3.398       3.430       3.492
+    T2SELFES         4.744       4.886       4.959       5.340       5.720       5.793       5.935
+    T2SELFES         3.315       3.391       3.430       3.634       3.838       3.877       3.953
+    T2SELFES         4.361       4.481       4.542       4.863       5.184       5.245       5.365
+    T2SELFES         3.608       3.696       3.741       3.975       4.210       4.255       4.343
+
+ Variances
+    T1SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+
+ Residual Variances
+    T1SELFES         0.387       0.418       0.435       0.518       0.602       0.618       0.649
+    T1SELFES         0.207       0.229       0.239       0.296       0.352       0.363       0.384
+    T1SELFES         0.394       0.423       0.437       0.514       0.590       0.605       0.633
+    T1SELFES         0.302       0.327       0.339       0.405       0.470       0.483       0.507
+    T1SELFES         0.325       0.356       0.373       0.457       0.541       0.557       0.588
+    T1SELFES         0.426       0.453       0.466       0.538       0.609       0.623       0.650
+    T1SELFES         0.244       0.271       0.285       0.358       0.431       0.445       0.472
+    T1SELFES         0.502       0.534       0.551       0.638       0.724       0.741       0.773
+    T1SELFES         0.347       0.381       0.398       0.487       0.577       0.594       0.628
+    T1SELFES         0.185       0.204       0.214       0.264       0.315       0.325       0.344
+    T2SELFES         0.252       0.282       0.297       0.376       0.456       0.471       0.501
+    T2SELFES         0.228       0.265       0.284       0.382       0.480       0.499       0.536
+    T2SELFES         0.392       0.429       0.448       0.548       0.647       0.666       0.703
+    T2SELFES         0.361       0.390       0.404       0.480       0.556       0.571       0.599
+    T2SELFES         0.291       0.327       0.345       0.440       0.535       0.554       0.589
+    T2SELFES         0.470       0.499       0.513       0.589       0.665       0.679       0.707
+    T2SELFES         0.184       0.215       0.231       0.314       0.397       0.413       0.445
+    T2SELFES         0.526       0.566       0.587       0.694       0.801       0.821       0.861
+    T2SELFES         0.228       0.254       0.267       0.337       0.407       0.421       0.447
+    T2SELFES         0.238       0.260       0.271       0.330       0.388       0.400       0.422
+
+
+STDY Standardization
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       0.600       0.622       0.634       0.694       0.754       0.766       0.789
+    T1SELFESTE       0.612       0.632       0.643       0.697       0.752       0.762       0.783
+    T1SELFESTE       0.648       0.669       0.680       0.737       0.794       0.805       0.826
+    T1SELFESTE       0.730       0.747       0.756       0.801       0.847       0.855       0.872
+    T1SELFESTE       0.618       0.642       0.654       0.716       0.779       0.791       0.814
+
+ T1SE2    BY
+    T1SELFESTE       0.786       0.799       0.805       0.839       0.873       0.879       0.892
+    T1SELFESTE       0.705       0.721       0.729       0.772       0.814       0.822       0.838
+    T1SELFESTE       0.597       0.617       0.627       0.680       0.732       0.742       0.762
+    T1SELFESTE       0.489       0.516       0.530       0.602       0.674       0.688       0.715
+    T1SELFESTE       0.811       0.823       0.828       0.858       0.887       0.893       0.904
+
+ T2SE1    BY
+    T2SELFESTE       0.711       0.730       0.739       0.790       0.840       0.850       0.868
+    T2SELFESTE       0.557       0.585       0.599       0.673       0.746       0.760       0.788
+    T2SELFESTE       0.649       0.672       0.685       0.748       0.812       0.824       0.848
+    T2SELFESTE       0.749       0.768       0.778       0.828       0.878       0.888       0.907
+    T2SELFESTE       0.747       0.763       0.771       0.814       0.857       0.865       0.881
+
+ T2SE2    BY
+    T2SELFESTE       0.688       0.712       0.724       0.786       0.849       0.861       0.884
+    T2SELFESTE       0.638       0.658       0.668       0.721       0.774       0.784       0.803
+    T2SELFESTE       0.549       0.571       0.582       0.641       0.700       0.711       0.734
+    T2SELFESTE       0.402       0.438       0.457       0.553       0.650       0.669       0.705
+    T2SELFESTE       0.763       0.776       0.783       0.819       0.855       0.862       0.875
+
+ T1SE2    WITH
+    T1SE1            0.563       0.593       0.609       0.692       0.774       0.790       0.820
+
+ T2SE1    WITH
+    T1SE1            0.608       0.636       0.650       0.725       0.799       0.813       0.841
+    T1SE2            0.444       0.477       0.494       0.584       0.673       0.690       0.723
+
+ T2SE2    WITH
+    T1SE1            0.473       0.504       0.519       0.600       0.682       0.697       0.728
+    T1SE2            0.710       0.730       0.740       0.793       0.846       0.857       0.876
+    T2SE1            0.331       0.380       0.405       0.535       0.666       0.691       0.740
+
+ T1SELFES WITH
+    T2SELFESTE       0.009       0.049       0.070       0.178       0.287       0.307       0.348
+
+ T1SELFES WITH
+    T2SELFESTE      -0.237      -0.194      -0.172      -0.057       0.058       0.080       0.123
+
+ T1SELFES WITH
+    T2SELFESTE       0.186       0.225       0.245       0.349       0.453       0.473       0.512
+
+ T1SELFES WITH
+    T2SELFESTE       0.069       0.105       0.123       0.220       0.317       0.335       0.371
+
+ T1SELFES WITH
+    T2SELFESTE      -0.009       0.035       0.057       0.173       0.289       0.311       0.354
+
+ T1SELFES WITH
+    T2SELFESTE       0.224       0.258       0.276       0.366       0.456       0.474       0.507
+
+ T1SELFES WITH
+    T2SELFESTE      -0.117      -0.067      -0.042       0.089       0.220       0.245       0.294
+
+ T1SELFES WITH
+    T2SELFESTE       0.077       0.114       0.133       0.231       0.330       0.348       0.385
+
+ T1SELFES WITH
+    T2SELFESTE       0.150       0.193       0.216       0.332       0.448       0.470       0.514
+
+ T1SELFES WITH
+    T2SELFESTE      -0.066      -0.019       0.005       0.132       0.259       0.283       0.331
+
+ Intercepts
+    T1SELFES         4.253       4.387       4.455       4.813       5.171       5.239       5.373
+    T1SELFES         3.422       3.504       3.545       3.762       3.979       4.021       4.102
+    T1SELFES         4.460       4.582       4.644       4.968       5.292       5.354       5.475
+    T1SELFES         3.093       3.158       3.191       3.366       3.540       3.573       3.638
+    T1SELFES         4.723       4.878       4.957       5.372       5.786       5.865       6.021
+    T1SELFES         2.965       3.032       3.067       3.247       3.427       3.462       3.529
+    T1SELFES         4.347       4.480       4.548       4.903       5.258       5.326       5.459
+    T1SELFES         3.265       3.337       3.374       3.567       3.760       3.797       3.869
+    T1SELFES         4.159       4.279       4.340       4.661       4.981       5.042       5.162
+    T1SELFES         3.315       3.389       3.426       3.624       3.821       3.859       3.933
+    T2SELFES         4.948       5.107       5.189       5.615       6.042       6.124       6.283
+    T2SELFES         3.514       3.591       3.631       3.838       4.045       4.084       4.162
+    T2SELFES         4.756       4.916       4.998       5.427       5.856       5.938       6.099
+    T2SELFES         3.417       3.486       3.521       3.705       3.888       3.924       3.992
+    T2SELFES         4.901       5.086       5.180       5.674       6.169       6.263       6.448
+    T2SELFES         2.974       3.036       3.068       3.233       3.398       3.430       3.492
+    T2SELFES         4.744       4.886       4.959       5.340       5.720       5.793       5.935
+    T2SELFES         3.315       3.391       3.430       3.634       3.838       3.877       3.953
+    T2SELFES         4.361       4.481       4.542       4.863       5.184       5.245       5.365
+    T2SELFES         3.608       3.696       3.741       3.975       4.210       4.255       4.343
+
+ Variances
+    T1SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+
+ Residual Variances
+    T1SELFES         0.387       0.418       0.435       0.518       0.602       0.618       0.649
+    T1SELFES         0.207       0.229       0.239       0.296       0.352       0.363       0.384
+    T1SELFES         0.394       0.423       0.437       0.514       0.590       0.605       0.633
+    T1SELFES         0.302       0.327       0.339       0.405       0.470       0.483       0.507
+    T1SELFES         0.325       0.356       0.373       0.457       0.541       0.557       0.588
+    T1SELFES         0.426       0.453       0.466       0.538       0.609       0.623       0.650
+    T1SELFES         0.244       0.271       0.285       0.358       0.431       0.445       0.472
+    T1SELFES         0.502       0.534       0.551       0.638       0.724       0.741       0.773
+    T1SELFES         0.347       0.381       0.398       0.487       0.577       0.594       0.628
+    T1SELFES         0.185       0.204       0.214       0.264       0.315       0.325       0.344
+    T2SELFES         0.252       0.282       0.297       0.376       0.456       0.471       0.501
+    T2SELFES         0.228       0.265       0.284       0.382       0.480       0.499       0.536
+    T2SELFES         0.392       0.429       0.448       0.548       0.647       0.666       0.703
+    T2SELFES         0.361       0.390       0.404       0.480       0.556       0.571       0.599
+    T2SELFES         0.291       0.327       0.345       0.440       0.535       0.554       0.589
+    T2SELFES         0.470       0.499       0.513       0.589       0.665       0.679       0.707
+    T2SELFES         0.184       0.215       0.231       0.314       0.397       0.413       0.445
+    T2SELFES         0.526       0.566       0.587       0.694       0.801       0.821       0.861
+    T2SELFES         0.228       0.254       0.267       0.337       0.407       0.421       0.447
+    T2SELFES         0.238       0.260       0.271       0.330       0.388       0.400       0.422
+
+
+STD Standardization
+
+                  Lower .5%  Lower 2.5%    Lower 5%    Estimate    Upper 5%  Upper 2.5%   Upper .5%
+
+ T1SE1    BY
+    T1SELFESTE       0.335       0.356       0.366       0.422       0.477       0.488       0.508
+    T1SELFESTE       0.355       0.373       0.382       0.430       0.478       0.487       0.505
+    T1SELFESTE       0.324       0.343       0.353       0.405       0.457       0.467       0.486
+    T1SELFESTE       0.407       0.426       0.435       0.485       0.535       0.545       0.563
+    T1SELFESTE       0.365       0.385       0.396       0.452       0.507       0.518       0.538
+
+ T1SE2    BY
+    T1SELFESTE       0.570       0.588       0.597       0.645       0.692       0.701       0.719
+    T1SELFESTE       0.517       0.537       0.547       0.599       0.651       0.661       0.681
+    T1SELFESTE       0.404       0.426       0.437       0.494       0.552       0.563       0.585
+    T1SELFESTE       0.358       0.381       0.393       0.456       0.518       0.530       0.554
+    T1SELFESTE       0.625       0.641       0.649       0.693       0.736       0.744       0.761
+
+ T2SE1    BY
+    T2SELFESTE       0.340       0.357       0.366       0.414       0.461       0.470       0.488
+    T2SELFESTE       0.288       0.308       0.318       0.371       0.423       0.434       0.453
+    T2SELFESTE       0.311       0.330       0.339       0.390       0.440       0.449       0.468
+    T2SELFESTE       0.393       0.409       0.417       0.461       0.504       0.512       0.528
+    T2SELFESTE       0.422       0.439       0.448       0.493       0.538       0.547       0.563
+
+ T2SE2    BY
+    T2SELFESTE       0.499       0.520       0.531       0.586       0.642       0.653       0.674
+    T2SELFESTE       0.432       0.453       0.463       0.517       0.572       0.582       0.603
+    T2SELFESTE       0.388       0.411       0.422       0.481       0.540       0.551       0.573
+    T2SELFESTE       0.294       0.322       0.336       0.410       0.485       0.499       0.527
+    T2SELFESTE       0.532       0.550       0.559       0.607       0.655       0.664       0.682
+
+ T1SE2    WITH
+    T1SE1            0.563       0.593       0.609       0.692       0.774       0.790       0.820
+
+ T2SE1    WITH
+    T1SE1            0.608       0.636       0.650       0.725       0.799       0.813       0.841
+    T1SE2            0.444       0.477       0.494       0.584       0.673       0.690       0.723
+
+ T2SE2    WITH
+    T1SE1            0.473       0.504       0.519       0.600       0.682       0.697       0.728
+    T1SE2            0.710       0.730       0.740       0.793       0.846       0.857       0.876
+    T2SE1            0.331       0.380       0.405       0.535       0.666       0.691       0.740
+
+ T1SELFES WITH
+    T2SELFESTE       0.000       0.006       0.009       0.025       0.041       0.044       0.051
+
+ T1SELFES WITH
+    T2SELFESTE      -0.045      -0.037      -0.033      -0.011       0.011       0.015       0.023
+
+ T1SELFES WITH
+    T2SELFESTE       0.024       0.033       0.038       0.063       0.088       0.093       0.102
+
+ T1SELFES WITH
+    T2SELFESTE       0.014       0.024       0.029       0.054       0.079       0.084       0.094
+
+ T1SELFES WITH
+    T2SELFESTE      -0.002       0.004       0.007       0.022       0.038       0.041       0.046
+
+ T1SELFES WITH
+    T2SELFESTE       0.058       0.071       0.078       0.112       0.147       0.154       0.167
+
+ T1SELFES WITH
+    T2SELFESTE      -0.014      -0.008      -0.005       0.010       0.025       0.028       0.034
+
+ T1SELFES WITH
+    T2SELFESTE       0.022       0.037       0.045       0.086       0.127       0.135       0.151
+
+ T1SELFES WITH
+    T2SELFESTE       0.016       0.025       0.029       0.051       0.074       0.078       0.087
+
+ T1SELFES WITH
+    T2SELFESTE      -0.013      -0.004       0.000       0.023       0.047       0.051       0.060
+
+ Intercepts
+    T1SELFES         2.845       2.863       2.873       2.924       2.974       2.984       3.003
+    T1SELFES         2.791       2.815       2.827       2.891       2.954       2.967       2.990
+    T1SELFES         2.983       3.003       3.012       3.064       3.115       3.125       3.144
+    T1SELFES         2.512       2.536       2.549       2.613       2.678       2.690       2.714
+    T1SELFES         2.880       2.897       2.906       2.952       2.997       3.006       3.023
+    T1SELFES         2.266       2.289       2.301       2.361       2.422       2.434       2.456
+    T1SELFES         2.891       2.910       2.919       2.969       3.020       3.029       3.048
+    T1SELFES         2.602       2.625       2.637       2.700       2.762       2.774       2.798
+    T1SELFES         2.856       2.876       2.886       2.939       2.992       3.002       3.021
+    T1SELFES         2.821       2.846       2.859       2.926       2.993       3.006       3.031
+    T2SELFES         2.873       2.890       2.898       2.941       2.985       2.993       3.009
+    T2SELFES         2.766       2.789       2.801       2.863       2.924       2.936       2.959
+    T2SELFES         2.921       2.938       2.947       2.992       3.038       3.046       3.063
+    T2SELFES         2.566       2.588       2.599       2.659       2.719       2.730       2.752
+    T2SELFES         2.886       2.903       2.911       2.954       2.998       3.006       3.022
+    T2SELFES         2.327       2.351       2.363       2.425       2.487       2.499       2.523
+    T2SELFES         2.897       2.914       2.923       2.969       3.016       3.024       3.042
+    T2SELFES         2.598       2.621       2.633       2.695       2.756       2.768       2.791
+    T2SELFES         2.865       2.884       2.894       2.944       2.994       3.004       3.023
+    T2SELFES         2.850       2.873       2.885       2.947       3.008       3.020       3.043
+
+ Variances
+    T1SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T1SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SE1            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+    T2SE2            1.000       1.000       1.000       1.000       1.000       1.000       1.000
+
+ Residual Variances
+    T1SELFES         0.143       0.154       0.160       0.191       0.222       0.228       0.240
+    T1SELFES         0.125       0.137       0.143       0.175       0.207       0.213       0.225
+    T1SELFES         0.145       0.157       0.163       0.195       0.228       0.234       0.246
+    T1SELFES         0.186       0.200       0.207       0.244       0.281       0.288       0.302
+    T1SELFES         0.100       0.109       0.114       0.138       0.162       0.167       0.176
+    T1SELFES         0.229       0.242       0.249       0.284       0.320       0.327       0.340
+    T1SELFES         0.091       0.100       0.105       0.131       0.157       0.162       0.172
+    T1SELFES         0.277       0.298       0.309       0.365       0.422       0.432       0.454
+    T1SELFES         0.137       0.150       0.157       0.194       0.230       0.237       0.251
+    T1SELFES         0.120       0.132       0.139       0.172       0.206       0.212       0.225
+    T2SELFES         0.071       0.079       0.083       0.103       0.124       0.128       0.136
+    T2SELFES         0.123       0.144       0.155       0.212       0.270       0.281       0.302
+    T2SELFES         0.110       0.124       0.130       0.166       0.203       0.209       0.223
+    T2SELFES         0.192       0.206       0.212       0.247       0.283       0.289       0.303
+    T2SELFES         0.073       0.084       0.090       0.119       0.149       0.154       0.165
+    T2SELFES         0.264       0.280       0.288       0.331       0.374       0.383       0.399
+    T2SELFES         0.053       0.064       0.069       0.097       0.125       0.131       0.141
+    T2SELFES         0.270       0.297       0.310       0.382       0.453       0.466       0.493
+    T2SELFES         0.083       0.093       0.098       0.124       0.150       0.155       0.164
+    T2SELFES         0.133       0.144       0.150       0.181       0.212       0.218       0.229
+
+
+MODEL MODIFICATION INDICES
+
+NOTE:  Modification indices for direct effects of observed dependent variables
+regressed on covariates may not be included.  To include these, request
+MODINDICES (ALL).
+
+Minimum M.I. value for printing the modification index    10.000
+
+                                   M.I.     E.P.C.  Std E.P.C.  StdYX E.P.C.
+
+No modification indices above the minimum value.
+
+
+
+DIAGRAM INFORMATION
+
+  Use View Diagram under the Diagram menu in the Mplus Editor to view the diagram.
+  If running Mplus from the Mplus Diagrammer, the diagram opens automatically.
+
+  Diagram output
+    c:\users\administrator\desktop\study 1\measurement invariance test\self-esteem\self-esteem m1.dgm
+
+     Beginning Time:  12:03:58
+        Ending Time:  12:03:58
+       Elapsed Time:  00:00:00
+
+
+
+MUTHEN & MUTHEN
+3463 Stoner Ave.
+Los Angeles, CA  90066
+
+Tel: (310) 391-9971
+Fax: (310) 391-8971
+Web: www.StatModel.com
+Support: Support@StatModel.com
+
+Copyright (c) 1998-2019 Muthen & Muthen
